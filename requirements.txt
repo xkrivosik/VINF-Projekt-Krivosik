@@ -1,0 +1,21 @@
+# Závislosti projektu (FishBase: crawler + extractor + indexer + QA)
+#
+#   pip install -r requirements.txt
+#   playwright install chromium        # stiahne prehliadač pre crawler
+
+# Crawler: headless Chromium - načítanie JS stránok, získanie linkov a textu
+playwright>=1.40
+
+# Extractor: parsovanie HTML do DOM (selektory CSS, odolnosť voči nevalidnému HTML)
+beautifulsoup4>=4.12
+
+# Rýchlejší parser pre BeautifulSoup (voliteľný; bez neho sa použije html.parser)
+lxml>=5.0
+
+# Spark pipeline (wiki dump, REGEX extrakcia, join) – Java 17+
+pyspark>=4.0
+pyarrow>=15.0
+
+# Lucene index cez JPype (PyLucene nemá build pre Python 3.14) + JAR-y v lib/
+JPype1>=1.5
+

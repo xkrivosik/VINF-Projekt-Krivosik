@@ -1,0 +1,3 @@
+* text=auto
+*.parquet binary
+*.jar binary

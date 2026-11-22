@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Lucene JAR-y – stiahne lucene/dl_jars.ps1 (resp. curl, viď README)
+lib/*.jar
+
+# Surové / veľké dáta (dajú sa znova vytvoriť crawlerom alebo Spark pipeline)
+crawl_data/
+linked_data/
+data/wiki/*
+!data/wiki/enwiki_joined/
+data/wiki/enwiki_joined/**/*.crc
+
+# Vygenerované indexy (python indexer.py build / python lucene/lucene_index.py build)
+index_data/
+data/lucene/fish_idx/
+
+# Spark / OS / IDE
+spark-warehouse/
+metastore_db/
+derby.log
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
