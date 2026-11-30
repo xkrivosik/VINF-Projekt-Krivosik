@@ -27,3 +27,7 @@ derby.log
 Thumbs.db
 .idea/
 .vscode/
+
+# Lokálny PDF report fázy Evaluácia (len lokálne, nie v repozitári)
+eval/Evaluacia_report.pdf
+eval/make_report_pdf.py
