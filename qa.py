@@ -243,6 +243,39 @@ REGIONS = [
      "names": ("madagascar",),
      "stems": ("madagascar",),
      "bbox": (-25.6, -11.9, 43.2, 50.5)},
+    # ---- moria, rieky a jazerá (doplnené po evaluácii, KROK 6) ----
+    # Pri vodných plochách sa hľadá len text v distribution (bbox by zachytil
+    # aj ryby z okolitej pevniny / iných povodí).
+    {"key": "cierne_more", "label": "Black Sea",
+     "names": ("black sea",), "stems": ("black sea",), "bbox": None},
+    {"key": "kaspicke_more", "label": "Caspian Sea",
+     "names": ("caspian sea", "caspian"), "stems": ("caspian",), "bbox": None},
+    {"key": "baltske_more", "label": "Baltic Sea",
+     "names": ("baltic sea", "baltic"), "stems": ("baltic",), "bbox": None},
+    {"key": "severne_more", "label": "North Sea",
+     "names": ("north sea",), "stems": ("north sea",), "bbox": None},
+    {"key": "stredozemne_more", "label": "Mediterranean Sea",
+     "names": ("mediterranean sea", "mediterranean"),
+     "stems": ("mediterranean",), "bbox": None},
+    {"key": "cervene_more", "label": "Red Sea",
+     "names": ("red sea",), "stems": ("red sea",), "bbox": None},
+    {"key": "dunaj", "label": "Danube",
+     "names": ("danube",), "stems": ("danub",), "bbox": None},
+    {"key": "amazonka", "label": "Amazon",
+     "names": ("amazon", "amazonia", "amazon river", "amazon basin"),
+     "stems": ("amazon",), "bbox": None},
+    {"key": "nil", "label": "Nile",
+     "names": ("nile",), "stems": ("nile",), "bbox": None},
+    {"key": "mekong", "label": "Mekong",
+     "names": ("mekong",), "stems": ("mekong",), "bbox": None},
+    {"key": "viktoria", "label": "Lake Victoria",
+     "names": ("lake victoria",), "stems": ("lake victoria",), "bbox": None},
+    {"key": "tanganika", "label": "Lake Tanganyika",
+     "names": ("lake tanganyika", "tanganyika"), "stems": ("tanganyika",),
+     "bbox": None},
+    {"key": "malawi_jazero", "label": "Lake Malawi",
+     "names": ("lake malawi", "lake nyasa"), "stems": ("lake malawi", "nyasa"),
+     "bbox": None},
 ]
 
 
@@ -304,7 +337,21 @@ DIET_SKIP = (
 )
 
 NUM_RE = re.compile(r"\d+(?:[.,]\d+)?")
-SIZE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(mm|cm|dm|m)\b", re.I)
+# jednotky aj vypísané slovom ("3 meters", "50 centimetres", "10 ft")
+SIZE_RE = re.compile(r"(\d+(?:[.,]\d+)?)\s*(millimet(?:er|re)s?|centimet(?:er|re)s?|"
+                     r"decimet(?:er|re)s?|met(?:er|re)s?|feet|foot|ft|mm|cm|dm|m)\b",
+                     re.I)
+UNIT_CM = {"mm": 0.1, "cm": 1.0, "dm": 10.0, "m": 100.0, "ft": 30.48}
+
+
+def unit_factor(unit):
+    """'meters' -> 100, 'centimetre' -> 1, 'feet' -> 30.48, 'mm' -> 0.1."""
+    u = unit.lower()
+    if u in UNIT_CM:
+        return UNIT_CM[u]
+    if u in ("feet", "foot"):
+        return UNIT_CM["ft"]
+    return UNIT_CM[{"milli": "mm", "centi": "cm", "decim": "dm"}.get(u[:5], "m")]
 BARE_NUM_RE = re.compile(r"(\d+(?:[.,]\d+)?)")
 SENT_SPLIT_RE = re.compile(r"(?<=[.!?])\s+(?=[A-Z(])")
 WORD_RE = re.compile(r"[a-z0-9]+")
@@ -518,7 +565,7 @@ def detect_size(query_norm):
         unit = "cm"                      # no unit next to "size" -> assume cm
         cleaned = query_norm[:b.start()] + " " + query_norm[b.end():]
 
-    factor = {"mm": 0.1, "cm": 1.0, "dm": 10.0, "m": 100.0}[unit]
+    factor = unit_factor(unit)
     return value * factor, mode, re.sub(r"\s+", " ", cleaned).strip()
 
 
@@ -903,6 +950,33 @@ def answer_search(query, top):
 #  HLAVNÁ LOGIKA
 # =====================================================================
 
+def common_name_in(query_norm):
+    """Najdlhší viacslovný bežný názov, ktorý je v dopyte ako celé slová."""
+    best = None
+    padded = f" {' '.join(WORD_RE.findall(query_norm))} "
+    for common in _BY_COMMON:
+        if " " in common and f" {common} " in padded:
+            if best is None or len(common) > len(best):
+                best = common
+    return best
+
+
+def parse_query(q):
+    """Rozbor normalizovaného dopytu -> (región, veľkosť_cm, režim, tokeny druhu).
+
+    Región, ktorý je súčasťou bežného názvu ("Danube salmon", "Black sea
+    shad"), sa ignoruje – inak by sa názov druhu rozpadol."""
+    load_rows()
+    region, q_rest = detect_region(q)
+    if region is not None:
+        common = common_name_in(q)
+        if common and detect_region(common)[0] is region:
+            region, q_rest = None, q
+    size_cm, size_mode, q_rest = detect_size(q_rest)
+    # názov ryby: slová, ktoré nezávisia od zámeru
+    return region, size_cm, size_mode, species_tokens(q_rest)
+
+
 def answer(query, limit=DEFAULT_LIST_LIMIT, top=5, show_query=True):
     """Analyzuje dopyt, vyberie zámer a vytlačí spracovanú odpoveď."""
     rows = load_rows()
@@ -913,11 +987,7 @@ def answer(query, limit=DEFAULT_LIST_LIMIT, top=5, show_query=True):
         print("=" * 74)
         print(f"QUESTION: {original.strip()}")
 
-    region, q_rest = detect_region(q)
-    size_cm, size_mode, q_rest = detect_size(q_rest)
-
-    # názov ryby: slová, ktoré nezávisia od zámeru
-    tokens = species_tokens(q_rest)
+    region, size_cm, size_mode, tokens = parse_query(q)
     species, how = (None, None)
     if tokens:
         species, how = resolve_species(" ".join(tokens), rows)

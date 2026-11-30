@@ -1,0 +1,5240 @@
+{
+ "q01": {
+  "text": "Northern pike",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "4638",
+     "258",
+     "3077",
+     "5514",
+     "298",
+     "11713",
+     "11701",
+     "16678",
+     "2623",
+     "3076"
+    ],
+    "rels": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.5359000010212185,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.6309297535714575
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "258",
+     "5133",
+     "4638",
+     "3075",
+     "12336",
+     "360",
+     "4332",
+     "11159",
+     "1181",
+     "3048"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 13.421800000287476,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "258"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 14.757799999642884,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "258"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 1766.5,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "258",
+     "https://www.fws.gov/story/northern-pike",
+     "https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html",
+     "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly",
+     "https://www.onxmaps.com/fish/species/northern-pike",
+     "https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/",
+     "https://www.youtube.com/watch?v=TKd30xOW-_s",
+     "https://gfp.sd.gov/northern-pike/",
+     "https://www.hookhack.com/html/fom040113_northernpike"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Northern_pike",
+     "https://www.fws.gov/story/northern-pike",
+     "https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html",
+     "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly",
+     "https://www.onxmaps.com/fish/species/northern-pike",
+     "https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/",
+     "https://www.youtube.com/watch?v=TKd30xOW-_s",
+     "https://gfp.sd.gov/northern-pike/",
+     "https://www.hookhack.com/html/fom040113_northernpike"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q02": {
+  "text": "Atlantic salmon",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "3674",
+     "236",
+     "10806",
+     "10449",
+     "16502",
+     "16505",
+     "6209",
+     "5048",
+     "9013",
+     "9158"
+    ],
+    "rels": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 8.049300000493531,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.6309297535714575
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "236",
+     "6963",
+     "240",
+     "244",
+     "5048",
+     "4528",
+     "245",
+     "243",
+     "241",
+     "755"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 7.348900000579306,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "236"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 11.754900000596535,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "236"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 1700.3,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "236",
+     "https://www.fisheries.noaa.gov/species/atlantic-salmon",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38210",
+     "https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/",
+     "https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon",
+     "https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=invasiveprofiles.atlanticsalmon_characteristics",
+     "https://nasco.int/atlantic-salmon/rivers/",
+     "https://www.montereybayaquarium.org/animals-the-ocean/how-to-choose-sustainable-seafood/sustainable-seafood-guides/salmon-buying-guide"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Atlantic_salmon",
+     "https://www.fisheries.noaa.gov/species/atlantic-salmon",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38210",
+     "https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/",
+     "https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon",
+     "https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=invasiveprofiles.atlanticsalmon_characteristics",
+     "https://nasco.int/atlantic-salmon/rivers/",
+     "https://www.montereybayaquarium.org/animals-the-ocean/how-to-choose-sustainable-seafood/sustainable-seafood-guides/salmon-buying-guide"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q03": {
+  "text": "great white shark",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "866",
+     "873",
+     "858",
+     "751",
+     "865",
+     "641",
+     "884",
+     "15840",
+     "864",
+     "871"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.1029999991005752,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.25,
+     "S@1": 0.0,
+     "nDCG@10": 0.43067655807339306
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "751",
+     "683",
+     "914",
+     "1235",
+     "1374",
+     "5144",
+     "4121",
+     "1011",
+     "891",
+     "898"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 7.150900000851834,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "751"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 9.20380000025034,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "751"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 394.0,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "751",
+     "https://www.worldwildlife.org/species/shark/great-white-shark/",
+     "https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2",
+     "https://www.fisheries.noaa.gov/species/white-shark",
+     "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+     "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+     "https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/",
+     "https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/",
+     "https://seaworld.org/animals/facts/cartilaginous-fish/great-white-shark/",
+     "https://www.australiangeographic.com.au/fact-file/great-white-shark-carcharodon-carcharias/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Great_white_shark",
+     "https://www.worldwildlife.org/species/shark/great-white-shark/",
+     "https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2",
+     "https://www.fisheries.noaa.gov/species/white-shark",
+     "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+     "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+     "https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/",
+     "https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/",
+     "https://seaworld.org/animals/facts/cartilaginous-fish/great-white-shark/",
+     "https://www.australiangeographic.com.au/fact-file/great-white-shark-carcharodon-carcharias/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q04": {
+  "text": "Esox lucius",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "258",
+     "4638",
+     "2711",
+     "2301",
+     "2712",
+     "16137",
+     "2939",
+     "2306",
+     "11390",
+     "9157"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.17049999951268546,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "258",
+     "2301",
+     "11390",
+     "2711",
+     "5133",
+     "4638",
+     "2306",
+     "16137",
+     "2712",
+     "2939"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 4.155500000706525,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "258"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 0.2573000001575565,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "258"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 464.1,
+    "note": "Genus + Species",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "258",
+     "https://www.fws.gov/species/northern-pike-esox-lucius",
+     "https://www.fishbase.se/summary/esox-lucius.html",
+     "https://www.inaturalist.org/taxa/55387-Esox-lucius",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102929/Esox_lucius",
+     "https://news.orvis.com/fly-fishing/fish-facts-northern-pike-esox-lucius-2",
+     "https://nas.er.usgs.gov/queries/factsheet.aspx",
+     "https://www.iucnredlist.org/species/135631/58312794/pdf",
+     "https://conservancy.umn.edu/items/adc9ea4e-52eb-467f-bfae-93050625975c",
+     "https://www.nps.gov/miss/learn/nature/northern-pike.htm"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Northern_pike",
+     "https://www.fws.gov/species/northern-pike-esox-lucius",
+     "https://www.fishbase.se/summary/esox-lucius.html",
+     "https://www.inaturalist.org/taxa/55387-Esox-lucius",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102929/Esox_lucius",
+     "https://news.orvis.com/fly-fishing/fish-facts-northern-pike-esox-lucius-2",
+     "https://nas.er.usgs.gov/queries/factsheet.aspx",
+     "https://www.iucnredlist.org/species/135631/58312794/pdf",
+     "https://conservancy.umn.edu/items/adc9ea4e-52eb-467f-bfae-93050625975c",
+     "https://www.nps.gov/miss/learn/nature/northern-pike.htm"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q05": {
+  "text": "electric eel",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "2087",
+     "2551",
+     "2552",
+     "4535",
+     "17407",
+     "2641",
+     "1779",
+     "2639",
+     "7472",
+     "2640"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 1.0893000016949372,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.25,
+     "S@1": 0.0,
+     "nDCG@10": 0.43067655807339306
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4535",
+     "2087",
+     "2553",
+     "2552",
+     "2551",
+     "5132",
+     "8215",
+     "15401",
+     "8723",
+     "2239"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.8144999996584374,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "4535"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 5.0878000001830515,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "4535"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 517.6,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Electric_eel",
+     "https://nationalzoo.si.edu/animals/electric-eel",
+     "https://aqua.org/explore/animals/electric-eel",
+     "https://www.uwa.edu.au/study/-/media/faculties/science/docs/electric-eels.pdf",
+     "https://www.nationalgeographic.com/animals/fish/facts/electric-eel",
+     "https://www.facebook.com/natgeo/videos/electric-eels-can-produce-shocks-of-up-to-860-volts-generated-by-organs-that-tak/1102205742225925/",
+     "https://www.nhm.ac.uk/discover/how-do-electric-eels-work.html",
+     "https://www.bristolaquarium.co.uk/blog/what-is-an-electric-eel/",
+     "https://electriceel.com/",
+     "https://www.discoverwildlife.com/animal-facts/fish/how-an-electric-eel-works"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Electric_eel",
+     "https://nationalzoo.si.edu/animals/electric-eel",
+     "https://aqua.org/explore/animals/electric-eel",
+     "https://www.uwa.edu.au/study/-/media/faculties/science/docs/electric-eels.pdf",
+     "https://www.nationalgeographic.com/animals/fish/facts/electric-eel",
+     "https://www.facebook.com/natgeo/videos/electric-eels-can-produce-shocks-of-up-to-860-volts-generated-by-organs-that-tak/1102205742225925/",
+     "https://www.nhm.ac.uk/discover/how-do-electric-eels-work.html",
+     "https://www.bristolaquarium.co.uk/blog/what-is-an-electric-eel/",
+     "https://electriceel.com/",
+     "https://www.discoverwildlife.com/animal-facts/fish/how-an-electric-eel-works"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q06": {
+  "text": "wels catfish",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "12118",
+     "12116",
+     "3020",
+     "6192",
+     "12154",
+     "13491",
+     "13982",
+     "6566",
+     "9357",
+     "13115"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.584299999900395,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "289",
+     "2108",
+     "1277",
+     "3020",
+     "7521",
+     "13296",
+     "2318",
+     "3054",
+     "1281",
+     "12090"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.988300000652089,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "289"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 5.464800000481773,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "289"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 683.9,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "289",
+     "https://nas.er.usgs.gov/queries/greatlakes/FactSheet.aspx",
+     "https://www.inaturalist.org/taxa/112581-Silurus-glanis",
+     "https://www.misin.msu.edu/facts/273",
+     "https://www.fieldandstream.com/stories/fishing/freshwater-fishing/catfishing/biggest-wels-catfish",
+     "https://jeffcurrier.com/fly-fishing-for-wels-catfish/",
+     "https://igfa.org/member-services/world-record/common-name/Wels",
+     "https://www.michigan.gov/invasives/id-report/fish/wels-catfish",
+     "https://www.anglingdirect.co.uk/species-guide/wels-catfish-silurus-glanis",
+     "https://www.facebook.com/JackPerksPhotography/posts/wels-catfish-are-the-best-fish-ever-welscatfish-science-nature/1459941666170465/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Wels_catfish",
+     "https://nas.er.usgs.gov/queries/greatlakes/FactSheet.aspx",
+     "https://www.inaturalist.org/taxa/112581-Silurus-glanis",
+     "https://www.misin.msu.edu/facts/273",
+     "https://www.fieldandstream.com/stories/fishing/freshwater-fishing/catfishing/biggest-wels-catfish",
+     "https://jeffcurrier.com/fly-fishing-for-wels-catfish/",
+     "https://igfa.org/member-services/world-record/common-name/Wels",
+     "https://www.michigan.gov/invasives/id-report/fish/wels-catfish",
+     "https://www.anglingdirect.co.uk/species-guide/wels-catfish-silurus-glanis",
+     "https://www.facebook.com/JackPerksPhotography/posts/wels-catfish-are-the-best-fish-ever-welscatfish-science-nature/1459941666170465/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q07": {
+  "text": "neon tetra",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "12394",
+     "12389",
+     "10691",
+     "12365",
+     "12376",
+     "12378",
+     "10654",
+     "10659",
+     "12397",
+     "10697"
+    ],
+    "rels": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.38840000161144417,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.3333333333333333,
+     "S@1": 0.0,
+     "nDCG@10": 0.5
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "10691",
+     "12394",
+     "10654",
+     "3876",
+     "5720",
+     "8195",
+     "10642",
+     "10741",
+     "12380",
+     "12403"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.4186999999074033,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "10691"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 5.94959999943967,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "8195",
+     "10691",
+     "12394"
+    ],
+    "rels": [
+     0,
+     1,
+     0
+    ],
+    "ms": 387.2,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.6309297535714575
+    }
+   },
+   "Google": {
+    "ids": [
+     "10691",
+     "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/neon-tetra-23507.html",
+     "https://aquaticarts.com/products/neon-tetras",
+     "https://flipaquatics.com/blogs/news/neon-tetra",
+     "https://www.youtube.com/watch",
+     "https://aquahuna.com/products/neon-tetra",
+     "https://www.seriouslyfish.com/species/paracheirodon-innesi",
+     "https://www.webmd.com/pets/what-to-know-about-neon-tetra",
+     "https://petzonesd.com/blogs/blog/neon-tetra-a-vibrant-and-popular-freshwater-aquarium-fish",
+     "https://www.liveaquaria.com/collections/tetras"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Neon_tetra",
+     "https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/neon-tetra-23507.html",
+     "https://aquaticarts.com/products/neon-tetras",
+     "https://flipaquatics.com/blogs/news/neon-tetra",
+     "https://www.youtube.com/watch",
+     "https://aquahuna.com/products/neon-tetra",
+     "https://www.seriouslyfish.com/species/paracheirodon-innesi",
+     "https://www.webmd.com/pets/what-to-know-about-neon-tetra",
+     "https://petzonesd.com/blogs/blog/neon-tetra-a-vibrant-and-popular-freshwater-aquarium-fish",
+     "https://www.liveaquaria.com/collections/tetras"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q08": {
+  "text": "ocean sunfish",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "1732",
+     "6310",
+     "3367",
+     "3380",
+     "3369",
+     "3368",
+     "7740",
+     "7189",
+     "3376",
+     "1750"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.4641000002011424,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "1732",
+     "942",
+     "4279",
+     "480",
+     "3539",
+     "1750",
+     "3379",
+     "3370",
+     "3367",
+     "3371"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.7043999998568324,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "1732"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 4.751700000269921,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "1732"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 638.2,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "1732",
+     "https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant",
+     "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish",
+     "https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish",
+     "https://www.wildlifetrusts.org/wildlife-explorer/marine/fish-including-sharks-skates-and-rays/sunfish",
+     "https://capemaywhalewatch.com/blog/the-mystery-of-the-oceanic-sunfish-mola-mola/",
+     "https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/",
+     "https://www.fishbase.se/summary/mola-mola",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081505/",
+     "https://2seewhales.com/blog/ocean-sunfish-facts/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Ocean_sunfish",
+     "https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant",
+     "https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish",
+     "https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish",
+     "https://www.wildlifetrusts.org/wildlife-explorer/marine/fish-including-sharks-skates-and-rays/sunfish",
+     "https://capemaywhalewatch.com/blog/the-mystery-of-the-oceanic-sunfish-mola-mola/",
+     "https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/",
+     "https://www.fishbase.se/summary/mola-mola",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC6081505/",
+     "https://2seewhales.com/blog/ocean-sunfish-facts/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q09": {
+  "text": "nothern pike",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "4638",
+     "5514",
+     "11713",
+     "11701",
+     "16678",
+     "2623",
+     "258",
+     "3076",
+     "298",
+     "2622"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.17300000035902485,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.1,
+     "RR": 0.14285714285714285,
+     "S@1": 0.0,
+     "nDCG@10": 0.3333333333333333
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4638",
+     "258",
+     "12336",
+     "5133",
+     "360",
+     "4332",
+     "11159",
+     "11701",
+     "11713",
+     "298"
+    ],
+    "rels": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.456400001392467,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.6309297535714575
+    }
+   },
+   "QA app": {
+    "ids": [
+     "258"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 4.373699999632663,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3197.2,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "258",
+     "https://www.fws.gov/story/northern-pike",
+     "https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html",
+     "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly",
+     "https://www.onxmaps.com/fish/species/northern-pike",
+     "https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/",
+     "https://www.youtube.com/watch?v=TKd30xOW-_s",
+     "https://gfp.sd.gov/northern-pike/",
+     "https://www.hookhack.com/html/fom040113_northernpike"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Northern_pike",
+     "https://www.fws.gov/story/northern-pike",
+     "https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html",
+     "https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf",
+     "https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly",
+     "https://www.onxmaps.com/fish/species/northern-pike",
+     "https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/",
+     "https://www.youtube.com/watch?v=TKd30xOW-_s",
+     "https://gfp.sd.gov/northern-pike/",
+     "https://www.hookhack.com/html/fom040113_northernpike"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q10": {
+  "text": "Salmo salr",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "4879",
+     "6209",
+     "6423",
+     "6210",
+     "4792",
+     "238",
+     "236",
+     "11964",
+     "13221",
+     "11963"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.030100000003585592,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.1,
+     "RR": 0.14285714285714285,
+     "S@1": 0.0,
+     "nDCG@10": 0.3333333333333333
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4879",
+     "238",
+     "4792",
+     "6210",
+     "236",
+     "6209",
+     "6423",
+     "2079",
+     "11970",
+     "11963"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.6596999996399973,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.2,
+     "S@1": 0.0,
+     "nDCG@10": 0.38685280723454163
+    }
+   },
+   "QA app": {
+    "ids": [
+     "236"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 4.797199999302393,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 312.9,
+    "note": "Genus + Species",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "236",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://www.fishbase.se/summary/Salmo_salar.html",
+     "https://animaldiversity.org/accounts/Salmo_salar/",
+     "https://cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104403/Salmo_salar",
+     "http://marinespecies.org/aphia.php",
+     "https://www.inaturalist.org/es/taxa/48648-Salmo-salar",
+     "https://ecos.fws.gov/ecp/species/2097",
+     "https://species.nbnatlas.org/species/NBNSYS0000188606"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Atlantic_salmon",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://www.fishbase.se/summary/Salmo_salar.html",
+     "https://animaldiversity.org/accounts/Salmo_salar/",
+     "https://cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104403/Salmo_salar",
+     "http://marinespecies.org/aphia.php",
+     "https://www.inaturalist.org/es/taxa/48648-Salmo-salar",
+     "https://ecos.fws.gov/ecp/species/2097",
+     "https://species.nbnatlas.org/species/NBNSYS0000188606"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q11": {
+  "text": "atlantic samon",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "16502",
+     "16505",
+     "9013",
+     "9158",
+     "10789",
+     "1030",
+     "12412",
+     "16291",
+     "9042",
+     "9005"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 4.740500000480097,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4956",
+     "2513",
+     "78",
+     "118",
+     "236",
+     "1084",
+     "24",
+     "1771",
+     "4186",
+     "378"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.281100000094739,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.2,
+     "S@1": 0.0,
+     "nDCG@10": 0.38685280723454163
+    }
+   },
+   "QA app": {
+    "ids": [
+     "236"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 3.917300000466639,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 4048.4,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "236",
+     "https://www.fisheries.noaa.gov/species/atlantic-salmon",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/",
+     "https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon",
+     "https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38769",
+     "https://invasivespecies.wa.gov/atlantic-salmon/",
+     "https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon",
+     "https://www.wildlifetrusts.org/wildlife-explorer/freshwater-fish/atlantic-salmon",
+     "https://newenglandwholesale.com/product/atlantic-salmon/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Atlantic_salmon",
+     "https://www.fisheries.noaa.gov/species/atlantic-salmon",
+     "https://www.fws.gov/species/atlantic-salmon-salmo-salar",
+     "https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/",
+     "https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon",
+     "https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38769",
+     "https://invasivespecies.wa.gov/atlantic-salmon/",
+     "https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon",
+     "https://www.wildlifetrusts.org/wildlife-explorer/freshwater-fish/atlantic-salmon",
+     "https://newenglandwholesale.com/product/atlantic-salmon/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q12": {
+  "text": "great white shrak",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "6472",
+     "2679",
+     "1257",
+     "4741",
+     "12679",
+     "5601",
+     "13746",
+     "5644",
+     "4865",
+     "15840"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 4.605000000083237,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "751",
+     "914",
+     "1235",
+     "1374",
+     "5144",
+     "683",
+     "4121",
+     "1011",
+     "3167",
+     "14288"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.452099999776692,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "751"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 5.641600000672042,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 4807.8,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "751",
+     "https://www.worldwildlife.org/species/shark/great-white-shark/",
+     "https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2",
+     "https://www.fisheries.noaa.gov/species/white-shark",
+     "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+     "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+     "https://www.mysticaquarium.org/whats-new/blog/exploring-great-white-sharks-fact-vs-fiction/",
+     "https://www.parquesreunidos.com/en/blog/the-great-white-shark",
+     "https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/",
+     "https://oceana.org/marine-life/great-white-shark/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Great_white_shark",
+     "https://www.worldwildlife.org/species/shark/great-white-shark/",
+     "https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2",
+     "https://www.fisheries.noaa.gov/species/white-shark",
+     "https://www.nationalgeographic.com/animals/fish/facts/great-white-shark",
+     "https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks",
+     "https://www.mysticaquarium.org/whats-new/blog/exploring-great-white-sharks-fact-vs-fiction/",
+     "https://www.parquesreunidos.com/en/blog/the-great-white-shark",
+     "https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/",
+     "https://oceana.org/marine-life/great-white-shark/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q13": {
+  "text": "electric fish",
+  "kind": "topic",
+  "n_relevant": 218,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "2087",
+     "2551",
+     "2552",
+     "4535",
+     "15945",
+     "1779",
+     "5132",
+     "5077",
+     "12224",
+     "5405"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 8.490100000926759,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9216017310213246
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4535",
+     "2087",
+     "2553",
+     "2552",
+     "2551",
+     "5132",
+     "8215",
+     "15401",
+     "8723",
+     "2239"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 1.8168999995396007,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9363792118010481
+    }
+   },
+   "QA app": {
+    "ids": [
+     "4535",
+     "2087",
+     "2553",
+     "2552",
+     "2551",
+     "5132",
+     "8215",
+     "15401",
+     "8723",
+     "2239"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 10.437300001285621,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9363792118010481
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "2087"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 739.3,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.22009176629808017
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Electric_fish",
+     "https://electricfish.co/",
+     "https://www.neaq.org/mormyrids-unique-fish-use-electricity-to-communicate/",
+     "https://www.britannica.com/animal/Electrophorus-electricus",
+     "https://a-z-animals.com/animals/fish/types-of-electric-fish-discover-10-shocking-fish/",
+     "https://www.youtube.com/shorts/LYBi5-2lY3g",
+     "https://www.sciencedirect.com/science/article/pii/S0960982211003496",
+     "https://www.facebook.com/fekaz.femi/posts/many-of-us-have-read-or-heard-about-the-electric-fish-this-fish-emits-electricit/10225066717569248/",
+     "https://utmsi.utexas.edu/science-and-the-sea/radio-program/electric-fish/",
+     "https://www.discoverwildlife.com/animal-facts/what-is-electroreception"
+    ],
+    "rels": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8611375561264454
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Electric_fish",
+     "https://electricfish.co/",
+     "https://www.neaq.org/mormyrids-unique-fish-use-electricity-to-communicate/",
+     "https://www.britannica.com/animal/Electrophorus-electricus",
+     "https://a-z-animals.com/animals/fish/types-of-electric-fish-discover-10-shocking-fish/",
+     "https://www.youtube.com/shorts/LYBi5-2lY3g",
+     "https://www.sciencedirect.com/science/article/pii/S0960982211003496",
+     "https://www.facebook.com/fekaz.femi/posts/many-of-us-have-read-or-heard-about-the-electric-fish-this-fish-emits-electricit/10225066717569248/",
+     "https://utmsi.utexas.edu/science-and-the-sea/radio-program/electric-fish/",
+     "https://www.discoverwildlife.com/animal-facts/what-is-electroreception"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q14": {
+  "text": "venomous fish",
+  "kind": "topic",
+  "n_relevant": 279,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "971",
+     "4613",
+     "4627",
+     "999",
+     "3056",
+     "4615",
+     "6392",
+     "7314",
+     "13132",
+     "4619"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 8.031299999856856,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4921",
+     "7919",
+     "1201",
+     "5817",
+     "1363",
+     "13746",
+     "7779",
+     "12605",
+     "12555",
+     "12641"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "ms": 2.1190999996179016,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8572048559638626
+    }
+   },
+   "QA app": {
+    "ids": [
+     "4921",
+     "7919",
+     "1201",
+     "5817",
+     "1363",
+     "13746",
+     "7779",
+     "12605",
+     "12555",
+     "12641"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     1
+    ],
+    "ms": 8.13170000037644,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8572048559638626
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 5710.0,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Venomous_fish",
+     "https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish",
+     "https://www.facebook.com/barjacksfishing/posts/10-fish-that-can-actually-poison-you-or-deliver-a-venomous-sting-%EF%B8%8Fsome-are-dange/1111928668360414/",
+     "https://www.visitsealife.com/sydney/whats-inside/animals/venomous-fish-species/",
+     "https://roundglasssustain.com/photo-stories/venomous-sea-creatures",
+     "https://fishbio.com/a-bite-sized-exploration-of-venomous-and-poisonous-fish/",
+     "https://www.siladen.com/the-oceans-most-venomous-fish-reef-stonefish/",
+     "https://fishy-af.com/blogs/species-guide/top-10-poisonous-and-venomous-fish",
+     "https://www.reddit.com/r/interestingasfuck/comments/o1c9ik/the_most_poisonous_fish_in_the_world_called/",
+     "https://www.reddit.com/r/ocean/comments/1t43ys3/the_most_poisonous_fish_in_world/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Venomous_fish",
+     "https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish",
+     "https://www.facebook.com/barjacksfishing/posts/10-fish-that-can-actually-poison-you-or-deliver-a-venomous-sting-%EF%B8%8Fsome-are-dange/1111928668360414/",
+     "https://www.visitsealife.com/sydney/whats-inside/animals/venomous-fish-species/",
+     "https://roundglasssustain.com/photo-stories/venomous-sea-creatures",
+     "https://fishbio.com/a-bite-sized-exploration-of-venomous-and-poisonous-fish/",
+     "https://www.siladen.com/the-oceans-most-venomous-fish-reef-stonefish/",
+     "https://fishy-af.com/blogs/species-guide/top-10-poisonous-and-venomous-fish",
+     "https://www.reddit.com/r/interestingasfuck/comments/o1c9ik/the_most_poisonous_fish_in_the_world_called/",
+     "https://www.reddit.com/r/ocean/comments/1t43ys3/the_most_poisonous_fish_in_world/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q15": {
+  "text": "fish causing ciguatera poisoning",
+  "kind": "topic",
+  "n_relevant": 234,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "215",
+     "5734",
+     "4827",
+     "262",
+     "265",
+     "178",
+     "1105",
+     "7372",
+     "5026",
+     "2656"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 7.707200000368175,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "6027",
+     "1105",
+     "1059",
+     "1427",
+     "265",
+     "1237",
+     "1092",
+     "1419",
+     "5008",
+     "4292"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 2.218100000391132,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9363792118010481
+    }
+   },
+   "QA app": {
+    "ids": [
+     "6027",
+     "1105",
+     "1059",
+     "1427",
+     "265",
+     "1237",
+     "1092",
+     "1419",
+     "5008",
+     "4292"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 11.955199999647448,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9363792118010481
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3798.5,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://my.clevelandclinic.org/health/diseases/ciguatera",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2579736/",
+     "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/CiguateraFishPoisoningFactSheet.pdf",
+     "https://en.wikipedia.org/wiki/Ciguatera_fish_poisoning",
+     "https://coastalscience.noaa.gov/project/ciguatera-fish-poisoning-identifying-toxic-species/",
+     "https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning",
+     "https://emedicine.medscape.com/article/813869-overview",
+     "https://wwwnc.cdc.gov/travel/page/fish-poisoning-ciguatera-scombroid",
+     "https://www.healthnz.govt.nz/health-topics/conditions-treatments/food-and-water-borne-diseases/ciguatera-fish-poisoning",
+     "https://www.ecdc.europa.eu/en/topics-z/ciguatera-fish-poisoning/factsheet-health-professionals-ciguatera-fish-poisoning"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://my.clevelandclinic.org/health/diseases/ciguatera",
+     "https://pmc.ncbi.nlm.nih.gov/articles/PMC2579736/",
+     "https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/CiguateraFishPoisoningFactSheet.pdf",
+     "https://en.wikipedia.org/wiki/Ciguatera_fish_poisoning",
+     "https://coastalscience.noaa.gov/project/ciguatera-fish-poisoning-identifying-toxic-species/",
+     "https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning",
+     "https://emedicine.medscape.com/article/813869-overview",
+     "https://wwwnc.cdc.gov/travel/page/fish-poisoning-ciguatera-scombroid",
+     "https://www.healthnz.govt.nz/health-topics/conditions-treatments/food-and-water-borne-diseases/ciguatera-fish-poisoning",
+     "https://www.ecdc.europa.eu/en/topics-z/ciguatera-fish-poisoning/factsheet-health-professionals-ciguatera-fish-poisoning"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q16": {
+  "text": "fish living in the Black Sea",
+  "kind": "topic",
+  "n_relevant": 139,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "1581",
+     "1577",
+     "1365",
+     "13000",
+     "1808",
+     "15260",
+     "2067",
+     "4598",
+     "4720",
+     "105"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1
+    ],
+    "ms": 20.605199999408796,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.6,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.6936634693435663
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "1581",
+     "1470",
+     "1758",
+     "361",
+     "2530",
+     "10192",
+     "3979",
+     "16535",
+     "12465",
+     "1209"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.5422000000835396,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.4,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.5541432109622958
+    }
+   },
+   "QA app": {
+    "ids": [
+     "2066",
+     "147",
+     "226",
+     "2577",
+     "301",
+     "9763",
+     "1823",
+     "4712",
+     "418",
+     "2505"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 64.39289999980247,
+    "note": "región (Black Sea)",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3796.2,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://www.fishi-pedia.com/fishes/native_regions/mer-noire",
+     "https://en.wikipedia.org/wiki/List_of_fishes_of_the_Black_Sea",
+     "https://www.fishbase.se/identification/RegionSpeciesList.php",
+     "https://mrbaba.bg/en/blog-vidove-riba-cherno-more",
+     "https://www.reddit.com/r/Fishing/comments/1gbi6j9/the_black_sea_the_most_boring_place_for_fishing/",
+     "https://www.inaturalist.org/projects/marine-fish-of-the-black-sea-and-azov-sea",
+     "https://allfishes.org/fish-habitat/fauna-of-the-black-sea/",
+     "https://www.fao.org/4/n7372e/N7372E03.htm",
+     "https://www.facebook.com/fb-answers/black-sea-fish-species-list/",
+     "https://www.fishbase.se/trophiceco/FishEcoList.php"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.914856882358379
+    },
+    "urls": [
+     "https://www.fishi-pedia.com/fishes/native_regions/mer-noire",
+     "https://en.wikipedia.org/wiki/List_of_fishes_of_the_Black_Sea",
+     "https://www.fishbase.se/identification/RegionSpeciesList.php",
+     "https://mrbaba.bg/en/blog-vidove-riba-cherno-more",
+     "https://www.reddit.com/r/Fishing/comments/1gbi6j9/the_black_sea_the_most_boring_place_for_fishing/",
+     "https://www.inaturalist.org/projects/marine-fish-of-the-black-sea-and-azov-sea",
+     "https://allfishes.org/fish-habitat/fauna-of-the-black-sea/",
+     "https://www.fao.org/4/n7372e/N7372E03.htm",
+     "https://www.facebook.com/fb-answers/black-sea-fish-species-list/",
+     "https://www.fishbase.se/trophiceco/FishEcoList.php"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q17": {
+  "text": "fish of the Danube river",
+  "kind": "topic",
+  "n_relevant": 32,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "12073",
+     "9400",
+     "4664",
+     "6501",
+     "12326",
+     "251",
+     "10448",
+     "2793",
+     "2875",
+     "9671"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 10.991000001013163,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.4,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.5637884576902256
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "9400",
+     "6501",
+     "5473",
+     "4712",
+     "11819",
+     "4480",
+     "2831",
+     "2957",
+     "2810",
+     "3511"
+    ],
+    "rels": [
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.5829000005614944,
+    "note": "",
+    "metrics": {
+     "P@5": 0.4,
+     "P@10": 0.2,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.3589542101716347
+    }
+   },
+   "QA app": {
+    "ids": [
+     "2066",
+     "2505",
+     "4664",
+     "238",
+     "1450",
+     "4472",
+     "4783",
+     "8416",
+     "4878",
+     "6500"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 65.71230000008654,
+    "note": "región (Danube)",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 4620.0,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://www.fishbase.se/identification/RegionSpeciesList.php",
+     "https://www.fishi-pedia.com/fishes/basins/danube",
+     "https://blueplanetaquarium.com/blog/which-fish-live-in-the-danube-river/",
+     "https://www.fishbase.se/identification/RegionSpeciesList.php#2",
+     "https://www.facebook.com/fb-answers/fish-species-in-danube-river/",
+     "https://www.icpdr.org/publications/danube-day-2006-river-life",
+     "https://www.danubelifelines.eu/blog/giants-and-sprinters-safeguarding-the-danubes-migratory-fish",
+     "https://en.wikipedia.org/wiki/Danube",
+     "http://fishing-worldrecords.com/find",
+     "https://pubmed.ncbi.nlm.nih.gov/42204173/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8643145546088337
+    },
+    "urls": [
+     "https://www.fishbase.se/identification/RegionSpeciesList.php",
+     "https://www.fishi-pedia.com/fishes/basins/danube",
+     "https://blueplanetaquarium.com/blog/which-fish-live-in-the-danube-river/",
+     "https://www.fishbase.se/identification/RegionSpeciesList.php#2",
+     "https://www.facebook.com/fb-answers/fish-species-in-danube-river/",
+     "https://www.icpdr.org/publications/danube-day-2006-river-life",
+     "https://www.danubelifelines.eu/blog/giants-and-sprinters-safeguarding-the-danubes-migratory-fish",
+     "https://en.wikipedia.org/wiki/Danube",
+     "http://fishing-worldrecords.com/find",
+     "https://pubmed.ncbi.nlm.nih.gov/42204173/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q18": {
+  "text": "critically endangered sharks",
+  "kind": "topic",
+  "n_relevant": 20,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "5943",
+     "5939",
+     "5934",
+     "725",
+     "5944",
+     "12244",
+     "5937",
+     "4996",
+     "12599",
+     "8731"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 1.384400000461028,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.25,
+     "S@1": 0.0,
+     "nDCG@10": 0.09478836436955078
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "881",
+     "4642",
+     "908",
+     "891",
+     "863",
+     "871",
+     "887",
+     "747",
+     "90",
+     "641"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "ms": 2.2931000003154622,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8701249883466592
+    }
+   },
+   "QA app": {
+    "ids": [
+     "881",
+     "4642",
+     "908",
+     "891",
+     "863",
+     "871",
+     "887",
+     "747",
+     "90",
+     "641"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     0
+    ],
+    "ms": 12.004700000034063,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8701249883466592
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3635.5,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://saveourseas.com/worldofsharks/which-sharks-are-the-most-endangered",
+     "https://sharkangels.org/the-top-10-most-critically-endangered-sharks-and-rays/",
+     "https://en.wikipedia.org/wiki/List_of_threatened_sharks",
+     "https://sharkguardian.org/how-many-sharks-are-threatened-endangered",
+     "https://www.iucnssg.org/resources/policy-planning/iucnredlist/",
+     "https://www.worldwildlife.org/species/shark/",
+     "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1604454/full",
+     "https://www.fisheries.noaa.gov/international-affairs/shark-conservation",
+     "https://www.facebook.com/groups/SharkMOOC/posts/1746194305687210/",
+     "https://www.hai.swiss/en/database/red-list"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.7,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.7670273914429263
+    },
+    "urls": [
+     "https://saveourseas.com/worldofsharks/which-sharks-are-the-most-endangered",
+     "https://sharkangels.org/the-top-10-most-critically-endangered-sharks-and-rays/",
+     "https://en.wikipedia.org/wiki/List_of_threatened_sharks",
+     "https://sharkguardian.org/how-many-sharks-are-threatened-endangered",
+     "https://www.iucnssg.org/resources/policy-planning/iucnredlist/",
+     "https://www.worldwildlife.org/species/shark/",
+     "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1604454/full",
+     "https://www.fisheries.noaa.gov/international-affairs/shark-conservation",
+     "https://www.facebook.com/groups/SharkMOOC/posts/1746194305687210/",
+     "https://www.hai.swiss/en/database/red-list"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q19": {
+  "text": "fish larger than 3 meters",
+  "kind": "topic",
+  "n_relevant": 100,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "7179",
+     "17188",
+     "4186",
+     "16923",
+     "3783",
+     "16302",
+     "12544",
+     "3784",
+     "16921",
+     "16912"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 20.857100000284845,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "7708",
+     "6660",
+     "3493",
+     "7179",
+     "11719",
+     "8608",
+     "8468",
+     "10192",
+     "13780",
+     "5130"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.317399999810732,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "2061",
+     "2067",
+     "3267",
+     "2057",
+     "886",
+     "8940",
+     "7956",
+     "2546",
+     "751",
+     "5910"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 5.126200001541292,
+    "note": "veľkosť >= 300 cm",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 4972.5,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Arapaima",
+     "https://tnature.substack.com/p/insanely-large-fishes",
+     "https://www.discoverwildlife.com/animal-facts/fish/largest-river-fish",
+     "https://en.wikipedia.org/wiki/List_of_largest_fish",
+     "https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant",
+     "https://anglers-time.com/en/5973/",
+     "http://fishecology.org/Fishfacts/Largest%20fish%20in%20the%20world/",
+     "https://www.facebook.com/groups/803841163345267/posts/929609574101758/",
+     "https://fishingbooker.com/blog/biggest-freshwater-fish/",
+     "https://www.quora.com/What-is-the-biggest-fast-moving-fish-species-in-the-world"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Arapaima",
+     "https://tnature.substack.com/p/insanely-large-fishes",
+     "https://www.discoverwildlife.com/animal-facts/fish/largest-river-fish",
+     "https://en.wikipedia.org/wiki/List_of_largest_fish",
+     "https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant",
+     "https://anglers-time.com/en/5973/",
+     "http://fishecology.org/Fishfacts/Largest%20fish%20in%20the%20world/",
+     "https://www.facebook.com/groups/803841163345267/posts/929609574101758/",
+     "https://fishingbooker.com/blog/biggest-freshwater-fish/",
+     "https://www.quora.com/What-is-the-biggest-fast-moving-fish-species-in-the-world"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q20": {
+  "text": "deep sea fish",
+  "kind": "topic",
+  "n_relevant": 1437,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "15596",
+     "1581",
+     "1577",
+     "15591",
+     "15597",
+     "15605",
+     "7177",
+     "15604",
+     "15590",
+     "105"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 11.401499999919906,
+    "note": "",
+    "metrics": {
+     "P@5": 0.4,
+     "P@10": 0.6,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.5926825204089028
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "257",
+     "11841",
+     "4236",
+     "7382",
+     "4572",
+     "1333",
+     "779",
+     "12556",
+     "14573",
+     "7384"
+    ],
+    "rels": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "ms": 1.990799999475712,
+    "note": "",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.5,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.4710361549625274
+    }
+   },
+   "QA app": {
+    "ids": [
+     "257",
+     "11841",
+     "4236",
+     "7382",
+     "4572",
+     "1333",
+     "779",
+     "12556",
+     "14573",
+     "7384"
+    ],
+    "rels": [
+     0,
+     1,
+     1,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     1
+    ],
+    "ms": 10.202100000242353,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.5,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.4710361549625274
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 4426.6,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Deep-sea_fish",
+     "https://www.montereybayaquarium.org/visit/exhibits/into-the-deep/deep-sea-animals-a-to-z",
+     "https://news.mongabay.com/short-article/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
+     "https://www.nhm.ac.uk/discover/the-fishes-of-the-deep-sea.html",
+     "https://www.sciencedaily.com/releases/2026/11/261117033917.htm",
+     "https://australian.museum/learn/animals/fishes/deep-sea-fish-images/",
+     "https://oceanexplorer.noaa.gov/ocean-fact/what-is-the-deepest-living-fish/",
+     "https://fishingbooker.com/blog/deep-sea-fish/",
+     "https://www.mbari.org/education/animals-of-the-deep/",
+     "https://www.reddit.com/r/deepseacreatures/comments/1dzafs1/what_are_some_of_your_personal_favorite_deep_sea/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9305687780632227
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Deep-sea_fish",
+     "https://www.montereybayaquarium.org/visit/exhibits/into-the-deep/deep-sea-animals-a-to-z",
+     "https://news.mongabay.com/short-article/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/",
+     "https://www.nhm.ac.uk/discover/the-fishes-of-the-deep-sea.html",
+     "https://www.sciencedaily.com/releases/2026/11/261117033917.htm",
+     "https://australian.museum/learn/animals/fishes/deep-sea-fish-images/",
+     "https://oceanexplorer.noaa.gov/ocean-fact/what-is-the-deepest-living-fish/",
+     "https://fishingbooker.com/blog/deep-sea-fish/",
+     "https://www.mbari.org/education/animals-of-the-deep/",
+     "https://www.reddit.com/r/deepseacreatures/comments/1dzafs1/what_are_some_of_your_personal_favorite_deep_sea/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q21": {
+  "text": "aquarium fish from the Amazon",
+  "kind": "topic",
+  "n_relevant": 185,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "12323",
+     "11168",
+     "12286",
+     "12262",
+     "10736",
+     "10725",
+     "1639",
+     "11185",
+     "12199",
+     "11905"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ms": 8.597100000770297,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9266360779006398
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "11015",
+     "3225",
+     "1639",
+     "8082",
+     "1626",
+     "1657",
+     "12286",
+     "1526",
+     "12341",
+     "12199"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ms": 1.3054000010015443,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.4,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.42333070005078094
+    }
+   },
+   "QA app": {
+    "ids": [
+     "2076",
+     "6420",
+     "1427",
+     "2628",
+     "7555",
+     "12145",
+     "12224",
+     "6421",
+     "8695",
+     "4511"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 52.06940000061877,
+    "note": "región (Amazon)",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.5,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.5075394027672818
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3572.5,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://www.fishi-pedia.com/fishes/basins/amazone",
+     "https://amazoniafish.com/",
+     "https://www.reddit.com/r/Aquariums/comments/hfa0s3/amazon_biotope_aquarium_what_fish/",
+     "https://laselvajunglelodge.com/fish-of-the-amazon-a-simple-guide/",
+     "https://www.amazon.com/live-freshwater-fish-aquarium/s",
+     "https://uk.pinterest.com/ituarteandres/fish-for-an-amazon-biotope/",
+     "https://glassandgill.co.za/pages/amazon-rain-forest",
+     "https://www.practicalfishkeeping.co.uk/features/how-to-set-up-an-amazon-themed-aquarium/",
+     "https://www.facebook.com/groups/ColoringBooksForAdults/posts/4513820328898884/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8512360941594272
+    },
+    "urls": [
+     "https://www.fishi-pedia.com/fishes/basins/amazone",
+     "https://amazoniafish.com/",
+     "https://www.reddit.com/r/Aquariums/comments/hfa0s3/amazon_biotope_aquarium_what_fish/",
+     "https://laselvajunglelodge.com/fish-of-the-amazon-a-simple-guide/",
+     "https://www.amazon.com/live-freshwater-fish-aquarium/s",
+     "https://uk.pinterest.com/ituarteandres/fish-for-an-amazon-biotope/",
+     "https://glassandgill.co.za/pages/amazon-rain-forest",
+     "https://www.practicalfishkeeping.co.uk/features/how-to-set-up-an-amazon-themed-aquarium/",
+     "https://www.facebook.com/groups/ColoringBooksForAdults/posts/4513820328898884/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "q22": {
+  "text": "salmon and trout species",
+  "kind": "topic",
+  "n_relevant": 71,
+  "heldout": false,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "238",
+     "6209",
+     "248",
+     "6211",
+     "6210",
+     "2690",
+     "6423",
+     "236",
+     "4792",
+     "3674"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0
+    ],
+    "ms": 5.739300000641379,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.9363792118010481
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "5048",
+     "16686",
+     "2687",
+     "242",
+     "6210",
+     "246",
+     "6423",
+     "4792",
+     "6209",
+     "248"
+    ],
+    "rels": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 1.4167000008455943,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.9,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.7799082337019198
+    }
+   },
+   "QA app": {
+    "ids": [
+     "5048",
+     "16686",
+     "2687",
+     "242",
+     "6210",
+     "246",
+     "6423",
+     "4792",
+     "6209",
+     "248"
+    ],
+    "rels": [
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 10.00219999878027,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.9,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.7799082337019198
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 3710.1,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://extension.purdue.edu/extmedia/fnr/fnr-579-w.pdf",
+     "https://ocean.si.edu/ocean-life/fish/complicated-tale-salmon-and-trout",
+     "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Education/Misc/ID-GL-Trout-Salmon.pdf",
+     "https://nativetroutflyfishing.com/troutandsalmon.htm",
+     "https://kingcounty.gov/en/dept/dnrp/nature-recreation/environment-ecology-conservation/wildlife/fish-and-shellfish/sal…",
+     "https://scottandnix.com/pages/north-american-trout-salmon-species",
+     "https://outdoorcharts.com/products/trout-and-salmon-identification-chart-11",
+     "https://www.adfg.alaska.gov/static-f/fishing/PDFs/sport/fishid-10hq.pdf"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8701249883466592
+    },
+    "urls": [
+     "https://extension.purdue.edu/extmedia/fnr/fnr-579-w.pdf",
+     "https://ocean.si.edu/ocean-life/fish/complicated-tale-salmon-and-trout",
+     "https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Education/Misc/ID-GL-Trout-Salmon.pdf",
+     "https://nativetroutflyfishing.com/troutandsalmon.htm",
+     "https://kingcounty.gov/en/dept/dnrp/nature-recreation/environment-ecology-conservation/wildlife/fish-and-shellfish/sal…",
+     "https://scottandnix.com/pages/north-american-trout-salmon-species",
+     "https://outdoorcharts.com/products/trout-and-salmon-identification-chart-11",
+     "https://www.adfg.alaska.gov/static-f/fishing/PDFs/sport/fishid-10hq.pdf"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h01": {
+  "text": "Atlantic cod",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "10311",
+     "6307",
+     "16283",
+     "300",
+     "69",
+     "25",
+     "17049",
+     "1084",
+     "7128",
+     "5441"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 3.19370000033814,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.2,
+     "S@1": 0.0,
+     "nDCG@10": 0.38685280723454163
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "69",
+     "316",
+     "7128",
+     "25",
+     "481",
+     "24",
+     "1872",
+     "319",
+     "308",
+     "7130"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 1.4977999999246094,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "69"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 2.652900000612135,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "69"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 2814.5,
+    "note": "Common name: is",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "69",
+     "https://www.fisheries.noaa.gov/species/atlantic-cod",
+     "https://www.inaturalist.org/taxa/63740-Gadus-morhua",
+     "https://www.seafoodwatch.org/recommendation/cod/atlantic-cod-23738",
+     "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/atlantic-cod-fish",
+     "https://www.mass.gov/info-details/learn-about-atlantic-cod",
+     "https://www.faroeseseafood.com/species/atlantic-cod",
+     "https://outerseas.co/blogs/learn/types-of-cod-fish",
+     "https://umaine.edu/cooperative-aquaculture/cod/",
+     "https://www.seaaroundus.org/atlantic-cod-past-and-present/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Atlantic_cod",
+     "https://www.fisheries.noaa.gov/species/atlantic-cod",
+     "https://www.inaturalist.org/taxa/63740-Gadus-morhua",
+     "https://www.seafoodwatch.org/recommendation/cod/atlantic-cod-23738",
+     "https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/atlantic-cod-fish",
+     "https://www.mass.gov/info-details/learn-about-atlantic-cod",
+     "https://www.faroeseseafood.com/species/atlantic-cod",
+     "https://outerseas.co/blogs/learn/types-of-cod-fish",
+     "https://umaine.edu/cooperative-aquaculture/cod/",
+     "https://www.seaaroundus.org/atlantic-cod-past-and-present/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h02": {
+  "text": "Oncorhynchus mykiss",
+  "kind": "known",
+  "n_relevant": 1,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "2687",
+     "2686",
+     "239",
+     "4731",
+     "6208",
+     "16686",
+     "10448",
+     "2689",
+     "242",
+     "240"
+    ],
+    "rels": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.025100000129896216,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 0.3333333333333333,
+     "S@1": 0.0,
+     "nDCG@10": 0.5
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "239",
+     "2687",
+     "240",
+     "2686",
+     "10448",
+     "4731",
+     "241",
+     "16686",
+     "6208",
+     "244"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.9711000002425862,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "239"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 0.18009999985224567,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [
+     "239",
+     "2686"
+    ],
+    "rels": [
+     1,
+     0
+    ],
+    "ms": 2104.1,
+    "note": "Genus + Species",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "239",
+     "https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss",
+     "https://www.fishbase.se/summary/oncorhynchus-mykiss.html",
+     "https://www.wildtrout.org/content/rainbow-trout",
+     "https://nas.er.usgs.gov/queries/FactSheet.aspx",
+     "https://wildlife.ca.gov/Conservation/Fishes/Coastal-Rainbow-Trout-Steelhead",
+     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Fish/Rainbow-Trout-Steelhead",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103810/Oncorhynchus_mykiss_irideus",
+     "https://news.orvis.com/fly-fishing/fish-facts-rainbow-trout-oncorhynchus-mykiss",
+     "https://www.nps.gov/shen/learn/nature/rainbow-trout.htm"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Rainbow_trout",
+     "https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss",
+     "https://www.fishbase.se/summary/oncorhynchus-mykiss.html",
+     "https://www.wildtrout.org/content/rainbow-trout",
+     "https://nas.er.usgs.gov/queries/FactSheet.aspx",
+     "https://wildlife.ca.gov/Conservation/Fishes/Coastal-Rainbow-Trout-Steelhead",
+     "https://www.nwf.org/Educational-Resources/Wildlife-Guide/Fish/Rainbow-Trout-Steelhead",
+     "https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103810/Oncorhynchus_mykiss_irideus",
+     "https://news.orvis.com/fly-fishing/fish-facts-rainbow-trout-oncorhynchus-mykiss",
+     "https://www.nps.gov/shen/learn/nature/rainbow-trout.htm"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h03": {
+  "text": "comon carp",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "1450",
+     "10215",
+     "17296",
+     "9781",
+     "3169",
+     "14473",
+     "6252",
+     "13161",
+     "11643",
+     "6249"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.11339999946358148,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "270",
+     "6376",
+     "4494",
+     "4635",
+     "13173",
+     "79",
+     "4602",
+     "11643",
+     "4797",
+     "14967"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 0.8459000000584638,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "QA app": {
+    "ids": [
+     "1450"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 2.350700000533834,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 9482.2,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "1450",
+     "https://nas.er.usgs.gov/queries/factsheet.aspx",
+     "https://www.dnr.state.mn.us/invasives/aquaticanimals/commoncarp/index.html",
+     "https://extension.umn.edu/natural-resources/forestry-and-wildlife/invasive-species/common-carp",
+     "https://www.inaturalist.org/taxa/53911-Cyprinus-carpio",
+     "https://www.seafoodwatch.org/recommendation/carp/common-carp-56480",
+     "https://www.georgiaaquarium.org/animal/common-carp/",
+     "https://www.cleanlakesalliance.org/lake-ecology/carp/",
+     "https://www.fws.gov/rivers/carp/sites/default/files/documents/CIcommoncarp_0.pdf"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Common_carp",
+     "https://nas.er.usgs.gov/queries/factsheet.aspx",
+     "https://www.dnr.state.mn.us/invasives/aquaticanimals/commoncarp/index.html",
+     "https://extension.umn.edu/natural-resources/forestry-and-wildlife/invasive-species/common-carp",
+     "https://www.inaturalist.org/taxa/53911-Cyprinus-carpio",
+     "https://www.seafoodwatch.org/recommendation/carp/common-carp-56480",
+     "https://www.georgiaaquarium.org/animal/common-carp/",
+     "https://www.cleanlakesalliance.org/lake-ecology/carp/",
+     "https://www.fws.gov/rivers/carp/sites/default/files/documents/CIcommoncarp_0.pdf"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h04": {
+  "text": "red lionfsh",
+  "kind": "typo",
+  "n_relevant": 1,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "5601",
+     "7311",
+     "12603",
+     "1843",
+     "16886",
+     "10366",
+     "7649",
+     "178",
+     "15676",
+     "15591"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.5937000009434996,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "3121",
+     "1191",
+     "17",
+     "445",
+     "4501",
+     "3276",
+     "2876",
+     "9059",
+     "44",
+     "5195"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "ms": 1.5789999997650739,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.1,
+     "RR": 0.1,
+     "S@1": 0.0,
+     "nDCG@10": 0.2890648263178879
+    }
+   },
+   "QA app": {
+    "ids": [
+     "5195"
+    ],
+    "rels": [
+     1
+    ],
+    "ms": 2.4491999993188074,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.1,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 7506.0,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "5195",
+     "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/",
+     "https://www.nationalgeographic.com/animals/fish/facts/red-lionfish",
+     "https://fishdatabase.com/red-lionfish",
+     "https://www.seattleaquarium.org/animal/red-lionfish/",
+     "https://www.scseagrant.org/red-lionfish-super-invader-for-supper/",
+     "https://iiseagrant.org/NabInvader/AItoolkit/AI_Red_Lionfish.pdf",
+     "https://www.seafoodwatch.org/recommendation/lionfish/red-lionfish-12474",
+     "https://www.georgiaaquarium.org/animal/red-lionfish/"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Red_lionfish",
+     "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/",
+     "https://www.nationalgeographic.com/animals/fish/facts/red-lionfish",
+     "https://fishdatabase.com/red-lionfish",
+     "https://www.seattleaquarium.org/animal/red-lionfish/",
+     "https://www.scseagrant.org/red-lionfish-super-invader-for-supper/",
+     "https://iiseagrant.org/NabInvader/AItoolkit/AI_Red_Lionfish.pdf",
+     "https://www.seafoodwatch.org/recommendation/lionfish/red-lionfish-12474",
+     "https://www.georgiaaquarium.org/animal/red-lionfish/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h05": {
+  "text": "fish poisonous to eat",
+  "kind": "topic",
+  "n_relevant": 58,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "7326",
+     "7649",
+     "3928",
+     "447",
+     "10103",
+     "14571",
+     "8071",
+     "12864",
+     "8094",
+     "11270"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1
+    ],
+    "ms": 6.269200001042918,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.9,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.933745776545611
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "4761",
+     "14570",
+     "3928",
+     "8908",
+     "13081",
+     "7326",
+     "2622",
+     "8068",
+     "10523",
+     "6610"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ms": 1.530800000182353,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8318477135310891
+    }
+   },
+   "QA app": {
+    "ids": [
+     "4761",
+     "14570",
+     "3928",
+     "8908",
+     "13081",
+     "7326",
+     "2622",
+     "8068",
+     "10523",
+     "6610"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ms": 5.39059999937308,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8318477135310891
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 6011.7,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://en.wikipedia.org/wiki/Poisonous_fish",
+     "https://draxe.com/nutrition/fish-you-should-never-eat/",
+     "https://www.facebook.com/barjacksfishing/photos/",
+     "https://www.reddit.com/r/Fishing/comments/17x5p25/what_fish_cannot_be_eaten/",
+     "https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning",
+     "https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish",
+     "https://web-japan.org/trends/11_food/jfd202101_fugu.html",
+     "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/conditions/infectious+diseases/fish+poisoning/"
+    ],
+    "rels": [
+     1,
+     0,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.8,
+     "P@10": 0.7,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.7312625444731046
+    },
+    "urls": [
+     "https://en.wikipedia.org/wiki/Poisonous_fish",
+     "https://draxe.com/nutrition/fish-you-should-never-eat/",
+     "https://www.facebook.com/barjacksfishing/photos/",
+     "https://www.reddit.com/r/Fishing/comments/17x5p25/what_fish_cannot_be_eaten/",
+     "https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning",
+     "https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish",
+     "https://web-japan.org/trends/11_food/jfd202101_fugu.html",
+     "https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/conditions/infectious+diseases/fish+poisoning/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h06": {
+  "text": "cichlids of Lake Victoria",
+  "kind": "topic",
+  "n_relevant": 122,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "11089",
+     "10919",
+     "9473",
+     "9638",
+     "11588",
+     "1431",
+     "12617",
+     "9455",
+     "10861",
+     "9533"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.8806999998778338,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.1,
+     "RR": 0.16666666666666666,
+     "S@1": 0.0,
+     "nDCG@10": 0.07839826897867533
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "9638",
+     "1430",
+     "9473",
+     "11089",
+     "6797",
+     "11505",
+     "10919",
+     "9869",
+     "9533",
+     "9455"
+    ],
+    "rels": [
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 1.8134999991161749,
+    "note": "",
+    "metrics": {
+     "P@5": 0.4,
+     "P@10": 0.2,
+     "RR": 0.5,
+     "S@1": 0.0,
+     "nDCG@10": 0.22400556151517553
+    }
+   },
+   "QA app": {
+    "ids": [
+     "8867"
+    ],
+    "rels": [
+     0
+    ],
+    "ms": 3.603799999837065,
+    "note": "druh",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 8243.2,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://ronscichlids.com/collections/lake-victoria",
+     "https://www.fishkeeper.co.uk/stories/lake-victoria-cichlids",
+     "https://imperialtropicals.com/collections/lake-victoria",
+     "https://www.popularmechanics.com/science/animals/a45487047/rapid-evolution-cichlid-lake-victoria/",
+     "https://www.borstein.info/profiles/victoria/index.html",
+     "https://tropicalfishcompany.com/collections/lake-victoria-cichlids",
+     "https://thecichlidstage.com/new-website-dedicated-to-lake-victoria-basin-cichlids/",
+     "https://mikescichlids.com/shop/lake-victoria-cichlids/4"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.8,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.8701249883466592
+    },
+    "urls": [
+     "https://ronscichlids.com/collections/lake-victoria",
+     "https://www.fishkeeper.co.uk/stories/lake-victoria-cichlids",
+     "https://imperialtropicals.com/collections/lake-victoria",
+     "https://www.popularmechanics.com/science/animals/a45487047/rapid-evolution-cichlid-lake-victoria/",
+     "https://www.borstein.info/profiles/victoria/index.html",
+     "https://tropicalfishcompany.com/collections/lake-victoria-cichlids",
+     "https://thecichlidstage.com/new-website-dedicated-to-lake-victoria-basin-cichlids/",
+     "https://mikescichlids.com/shop/lake-victoria-cichlids/4"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h07": {
+  "text": "game fish in the Mediterranean",
+  "kind": "topic",
+  "n_relevant": 183,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "6828",
+     "1823",
+     "9193",
+     "1959",
+     "16311",
+     "147",
+     "16314",
+     "1875",
+     "3385",
+     "692"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1
+    ],
+    "ms": 6.576499999937369,
+    "note": "",
+    "metrics": {
+     "P@5": 0.2,
+     "P@10": 0.3,
+     "RR": 0.25,
+     "S@1": 0.0,
+     "nDCG@10": 0.23680742154717782
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "1823",
+     "1729",
+     "41",
+     "4964",
+     "1029",
+     "1777",
+     "8175",
+     "5424",
+     "2017",
+     "1697"
+    ],
+    "rels": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "ms": 1.8154999997932464,
+    "note": "",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.1,
+     "RR": 0.125,
+     "S@1": 0.0,
+     "nDCG@10": 0.06943122193677727
+    }
+   },
+   "QA app": {
+    "ids": [
+     "3267",
+     "8940",
+     "914",
+     "2066",
+     "147",
+     "226",
+     "749",
+     "752",
+     "912",
+     "878"
+    ],
+    "rels": [
+     1,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     1,
+     1,
+     1
+    ],
+    "ms": 47.14530000092054,
+    "note": "región (Mediterranean Sea)",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.7,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.6929852696575346
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 7705.0,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://www.marlinmag.com/travel/mediterraneans-big-game-fishery/",
+     "https://www.fishi-pedia.com/fishes/native_regions/mer-mediterranee",
+     "https://en.wikipedia.org/wiki/List_of_marine_game_fish",
+     "https://www.facebook.com/groups/1335205966563246/posts/3552582801492207/",
+     "https://fishing.news/news/39228/big-fish-in-search-of-mediterranean-trophy-fish",
+     "https://www.fishbase.se/trophiceco/FishEcoList.php",
+     "https://gt-fishing.com/fishing-destinations/mittelmeer/"
+    ],
+    "rels": [
+     1,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.4,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.47338717040861195
+    },
+    "urls": [
+     "https://www.marlinmag.com/travel/mediterraneans-big-game-fishery/",
+     "https://www.fishi-pedia.com/fishes/native_regions/mer-mediterranee",
+     "https://en.wikipedia.org/wiki/List_of_marine_game_fish",
+     "https://www.facebook.com/groups/1335205966563246/posts/3552582801492207/",
+     "https://fishing.news/news/39228/big-fish-in-search-of-mediterranean-trophy-fish",
+     "https://www.fishbase.se/trophiceco/FishEcoList.php",
+     "https://gt-fishing.com/fishing-destinations/mittelmeer/"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ },
+ "h08": {
+  "text": "endangered freshwater fish",
+  "kind": "topic",
+  "n_relevant": 630,
+  "heldout": true,
+  "systems": {
+   "TF-IDF": {
+    "ids": [
+     "12244",
+     "9805",
+     "10712",
+     "8763",
+     "10427",
+     "2983",
+     "2687",
+     "6123",
+     "15911",
+     "8764"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "ms": 10.35289999890665,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 1.0,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 1.0
+    }
+   },
+   "Lucene": {
+    "ids": [
+     "1518",
+     "8968",
+     "10803",
+     "17227",
+     "5705",
+     "12099",
+     "6334",
+     "268",
+     "10124",
+     "9935"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 2.025800000410527,
+    "note": "",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.3,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.4690000933206748
+    }
+   },
+   "QA app": {
+    "ids": [
+     "1518",
+     "8968",
+     "10803",
+     "17227",
+     "5705",
+     "12099",
+     "6334",
+     "268",
+     "10124",
+     "9935"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "ms": 11.70040000033623,
+    "note": "fulltext",
+    "metrics": {
+     "P@5": 0.6,
+     "P@10": 0.3,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.4690000933206748
+    }
+   },
+   "FishBase": {
+    "ids": [],
+    "rels": [],
+    "ms": 9771.0,
+    "note": "Common name: contains",
+    "metrics": {
+     "P@5": 0.0,
+     "P@10": 0.0,
+     "RR": 0.0,
+     "S@1": 0.0,
+     "nDCG@10": 0.0
+    }
+   },
+   "Google": {
+    "ids": [
+     "https://ecos.fws.gov/ecp/report/species-listings-by-tax-group",
+     "https://www.earthsendangered.com/continent.asp",
+     "https://en.wikipedia.org/wiki/List_of_critically_endangered_fishes",
+     "https://fishing.info/species/endangered-freshwater-fish/",
+     "https://fishdatabase.com/threatened-fish",
+     "https://www.iucnredlist.org/fr/search/list",
+     "https://www.rewild.org/lost-species/fishes",
+     "https://iucn.org/press-release/202501/one-quarter-freshwater-animals-risk-extinction-iucn-red-list"
+    ],
+    "rels": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     0,
+     1,
+     1
+    ],
+    "ms": null,
+    "note": "",
+    "metrics": {
+     "P@5": 1.0,
+     "P@10": 0.7,
+     "RR": 1.0,
+     "S@1": 1.0,
+     "nDCG@10": 0.7917267193679838
+    },
+    "urls": [
+     "https://ecos.fws.gov/ecp/report/species-listings-by-tax-group",
+     "https://www.earthsendangered.com/continent.asp",
+     "https://en.wikipedia.org/wiki/List_of_critically_endangered_fishes",
+     "https://fishing.info/species/endangered-freshwater-fish/",
+     "https://fishdatabase.com/threatened-fish",
+     "https://www.iucnredlist.org/fr/search/list",
+     "https://www.rewild.org/lost-species/fishes",
+     "https://iucn.org/press-release/202501/one-quarter-freshwater-animals-risk-extinction-iucn-red-list"
+    ],
+    "how": [
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne",
+     "ručne"
+    ]
+   }
+  }
+ }
+}

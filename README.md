@@ -9,7 +9,8 @@ z **FishBase**, obohatenými o **Wikipédiu**.
 | Crawler + extraktor | stiahne stránky FishBase (Playwright) a REGEXmi z nich vytiahne 13 764 druhov do `fish_data.csv` | `scraper.py`, `extractor_regex.py` |
 | Vlastný index + QA | invertovaný index (TF) s 3 metódami IDF, QA aplikácia | `indexer.py`, `qa.py` |
 | Spark | spracovanie celého anglického Wikipedia dumpu (25,8 GB), REGEX extrakcia, join s FishBase (9 957 wiki stránok) | `spark/` |
-| Lucene | index s 33 poľami (BM25), Boolean / Range / Phrase / Fuzzy dopyty, zapojený do QA | `lucene/`, `qa_lucene.py` |
+| Lucene | index s 34 poľami (BM25), Boolean / Range / Phrase / Fuzzy dopyty, zapojený do QA | `lucene/`, `qa_lucene.py` |
+| Evaluácia | 30 testovacích dopytov, P@k / MRR / nDCG, porovnanie s FishBase a Google | `eval/`, [eval/EVALUATION.md](eval/EVALUATION.md) |
 
 ## Rýchly štart
 
@@ -130,6 +131,25 @@ Spustí rovnaké dopyty nad oboma indexmi a vypíše zhodu top-10 výsledkov
 a časy (medián z 15 behov). Výsledok uloží do `data/lucene/compare_results.json`.
 Vyžaduje oba indexy z kroku 2.
 
+## 5a. Evaluácia (porovnanie s FishBase a Google)
+
+```powershell
+python eval/evaluate.py               # metriky + report eval/EVALUATION.md
+python eval/fishbase_search.py        # (voliteľne) znova stiahne výsledky z fishbase.se
+```
+
+* `eval/queries.py` – 22 testovacích dopytov (známy druh, preklep, tematický)
+  + 8 kontrolných (held-out) dopytov a relevančné kritériá
+* `eval/fishbase_search.py` – vyhľadávanie priamo na doméne FishBase
+  (formuláre Common name / Genus + Species), výsledky v `eval/results/fishbase_results.json`
+* `eval/google_results.txt` – top-10 z google.com (Google nedovoľuje
+  skriptované dopyty, zapisuje sa z prehliadača; formát je opísaný v súbore)
+* `eval/EVALUATION.md` – výsledný textový report (metodika, súhrnné tabuľky,
+  výsledky po dopytoch, top-5 každého systému, zistenia)
+
+Porovnávané systémy: vlastný TF-IDF, Lucene fulltext, celá QA aplikácia,
+FishBase, Google. Vyžaduje oba indexy z kroku 2.
+
 ## 6. Celá pipeline od nuly
 
 Tieto kroky treba len vtedy, ak chceš dáta vytvoriť znova.
@@ -217,6 +237,7 @@ VIS/
 ├─ fish_data.csv         extrahované dáta (1 riadok = 1 druh, oddeľovač ';')
 ├─ spark/                Wikipedia dump: ingest -> REGEX extrakcia -> join
 ├─ lucene/               Lucene: schéma a build, vyhľadávanie, porovnanie indexov, testy
+├─ eval/                 evaluácia: dopyty, FishBase/Google výsledky, report EVALUATION.md
 ├─ lib/                  Lucene JAR-y (nie sú v gite, stiahne lucene/dl_jars.ps1)
 └─ data/
    ├─ wiki/enwiki_joined/   výsledok joinu FishBase × Wikipedia (Parquet)

@@ -24,6 +24,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 JARS_DIR = ROOT / "lib"
 DEFAULT_INDEX_DIR = ROOT / "data" / "lucene" / "fish_idx"
+# stĺpce CSV spojené do textového poľa "traits"
+TRAIT_SOURCES = ("threat_to_humans", "iucn_status", "human_uses", "habitat",
+                 "zone", "climate_zone")
 
 
 # ---------------------------------------------------------------- JVM -------
@@ -95,6 +98,10 @@ class FishLuceneIndex:
       abstract          abstrakt z Wikipédie (JOIN, KROK 3) – rozširuje
                         plnohodnotné odpovede o zdroj mimo FishBase
       title_tags        použitia (fisheries/aquaculture/gamefish) ako text
+      traits            vlastnosti ako text: threat_to_humans (Venomous, ciguatera…),
+                        iucn_status, human_uses, habitat, zone, climate_zone –
+                        doplnené po evaluácii (KROK 6): "venomous fish" a pod.
+                        predtým nemali v texte čo nájsť
 
     KEYWORD (neanalyzované termy – presné filtrovanie v BooleanQuery):
       id                FishBase id (back-reference na CSV pre zobrazenie)
@@ -116,7 +123,8 @@ class FishLuceneIndex:
     """
 
     TEXT_FIELDS = ("scientific_name", "common_name", "distribution", "biology",
-                   "description", "etymology", "abstract", "title_tags")
+                   "description", "etymology", "abstract", "title_tags",
+                   "traits")
     KEYWORD_FIELDS = ("id", "sci_exact", "genus", "species", "class_name",
                       "order", "family", "habitat", "climate_zone", "zone",
                       "migration", "iucn_code", "wiki_iucn", "wiki_title",
@@ -219,6 +227,8 @@ class FishLuceneIndex:
             for fld in ("distribution", "biology", "description", "etymology",
                         "title_tags"):
                 d.add(J["TextField"](fld, r.get(fld) or "", J["Field"].Store.NO))
+            traits = " ; ".join(r.get(f) or "" for f in TRAIT_SOURCES)
+            d.add(J["TextField"]("traits", traits, J["Field"].Store.NO))
             d.add(J["TextField"]("abstract", wk.get("abstract") or "",
                                  J["Field"].Store.YES))
             # numeric

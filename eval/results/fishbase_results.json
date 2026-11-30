@@ -1,0 +1,530 @@
+{
+ "_meta": {
+  "fetched": "2026-11-30",
+  "site": "https://www.fishbase.se",
+  "top": 10
+ },
+ "q03": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=great+white+shark&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 394.0
+   }
+  ],
+  "ids": [
+   "751"
+  ],
+  "ms": 394.0,
+  "text": "great white shark"
+ },
+ "q04": {
+  "steps": [
+   {
+    "form": "Genus + Species",
+    "url": "https://www.fishbase.se/Nomenclature/ScientificNameSearchList.php?Genus=Esox&Species=lucius",
+    "hits": 1,
+    "ms": 464.1
+   }
+  ],
+  "ids": [
+   "258"
+  ],
+  "ms": 464.1,
+  "text": "Esox lucius"
+ },
+ "q05": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=electric+eel&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 517.6
+   }
+  ],
+  "ids": [
+   "4535"
+  ],
+  "ms": 517.6,
+  "text": "electric eel"
+ },
+ "q06": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=wels+catfish&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 683.9
+   }
+  ],
+  "ids": [
+   "289"
+  ],
+  "ms": 683.9,
+  "text": "wels catfish"
+ },
+ "q07": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=neon+tetra&crit1_operator=EQUAL",
+    "hits": 3,
+    "ms": 387.2
+   }
+  ],
+  "ids": [
+   "8195",
+   "10691",
+   "12394"
+  ],
+  "ms": 387.2,
+  "text": "neon tetra"
+ },
+ "q08": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=ocean+sunfish&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 638.2
+   }
+  ],
+  "ids": [
+   "1732"
+  ],
+  "ms": 638.2,
+  "text": "ocean sunfish"
+ },
+ "q09": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=nothern+pike&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 415.4
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=nothern+pike&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 2781.7
+   }
+  ],
+  "ids": [],
+  "ms": 3197.2,
+  "text": "nothern pike"
+ },
+ "q10": {
+  "steps": [
+   {
+    "form": "Genus + Species",
+    "url": "https://www.fishbase.se/Nomenclature/ScientificNameSearchList.php?Genus=Salmo&Species=salr",
+    "hits": 0,
+    "ms": 312.9
+   }
+  ],
+  "ids": [],
+  "ms": 312.9,
+  "text": "Salmo salr"
+ },
+ "q11": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=atlantic+samon&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1197.1
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=atlantic+samon&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 2851.2
+   }
+  ],
+  "ids": [],
+  "ms": 4048.4,
+  "text": "atlantic samon"
+ },
+ "q12": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=great+white+shrak&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 673.1
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=great+white+shrak&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 4134.7
+   }
+  ],
+  "ids": [],
+  "ms": 4807.8,
+  "text": "great white shrak"
+ },
+ "q13": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=electric+fish&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 739.3
+   }
+  ],
+  "ids": [
+   "2087"
+  ],
+  "ms": 739.3,
+  "text": "electric fish"
+ },
+ "q14": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=venomous+fish&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 928.2
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=venomous+fish&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 4781.8
+   }
+  ],
+  "ids": [],
+  "ms": 5710.0,
+  "text": "venomous fish"
+ },
+ "q15": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+causing+ciguatera+poisoning&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1204.4
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+causing+ciguatera+poisoning&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 2594.1
+   }
+  ],
+  "ids": [],
+  "ms": 3798.5,
+  "text": "fish causing ciguatera poisoning"
+ },
+ "q16": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+living+in+the+Black+Sea&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 720.4
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+living+in+the+Black+Sea&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 3075.8
+   }
+  ],
+  "ids": [],
+  "ms": 3796.2,
+  "text": "fish living in the Black Sea"
+ },
+ "q17": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+of+the+Danube+river&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1178.5
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+of+the+Danube+river&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 3441.5
+   }
+  ],
+  "ids": [],
+  "ms": 4620.0,
+  "text": "fish of the Danube river"
+ },
+ "q18": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=critically+endangered+sharks&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 582.7
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=critically+endangered+sharks&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 3052.7
+   }
+  ],
+  "ids": [],
+  "ms": 3635.5,
+  "text": "critically endangered sharks"
+ },
+ "q19": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+larger+than+3+meters&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1214.4
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+larger+than+3+meters&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 3758.2
+   }
+  ],
+  "ids": [],
+  "ms": 4972.5,
+  "text": "fish larger than 3 meters"
+ },
+ "q20": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=deep+sea+fish&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1329.7
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=deep+sea+fish&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 3097.0
+   }
+  ],
+  "ids": [],
+  "ms": 4426.6,
+  "text": "deep sea fish"
+ },
+ "q21": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=aquarium+fish+from+the+Amazon&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 851.5
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=aquarium+fish+from+the+Amazon&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 2721.0
+   }
+  ],
+  "ids": [],
+  "ms": 3572.5,
+  "text": "aquarium fish from the Amazon"
+ },
+ "q22": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=salmon+and+trout+species&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 984.2
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=salmon+and+trout+species&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 2725.9
+   }
+  ],
+  "ids": [],
+  "ms": 3710.1,
+  "text": "salmon and trout species"
+ },
+ "q01": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=Northern+pike&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 1766.5
+   }
+  ],
+  "ids": [
+   "258"
+  ],
+  "ms": 1766.5,
+  "text": "Northern pike"
+ },
+ "q02": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=Atlantic+salmon&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 1700.3
+   }
+  ],
+  "ids": [
+   "236"
+  ],
+  "ms": 1700.3,
+  "text": "Atlantic salmon"
+ },
+ "h01": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=Atlantic+cod&crit1_operator=EQUAL",
+    "hits": 1,
+    "ms": 2814.5
+   }
+  ],
+  "ids": [
+   "69"
+  ],
+  "ms": 2814.5,
+  "text": "Atlantic cod"
+ },
+ "h02": {
+  "steps": [
+   {
+    "form": "Genus + Species",
+    "url": "https://www.fishbase.se/Nomenclature/ScientificNameSearchList.php?Genus=Oncorhynchus&Species=mykiss",
+    "hits": 2,
+    "ms": 2104.1
+   }
+  ],
+  "ids": [
+   "239",
+   "2686"
+  ],
+  "ms": 2104.1,
+  "text": "Oncorhynchus mykiss"
+ },
+ "h03": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=comon+carp&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 3312.4
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=comon+carp&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 6169.8
+   }
+  ],
+  "ids": [],
+  "ms": 9482.2,
+  "text": "comon carp"
+ },
+ "h04": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=red+lionfsh&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 2345.1
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=red+lionfsh&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 5160.9
+   }
+  ],
+  "ids": [],
+  "ms": 7506.0,
+  "text": "red lionfsh"
+ },
+ "h05": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+poisonous+to+eat&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 1764.9
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=fish+poisonous+to+eat&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 4246.8
+   }
+  ],
+  "ids": [],
+  "ms": 6011.7,
+  "text": "fish poisonous to eat"
+ },
+ "h06": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=cichlids+of+Lake+Victoria&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 2894.6
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=cichlids+of+Lake+Victoria&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 5348.7
+   }
+  ],
+  "ids": [],
+  "ms": 8243.2,
+  "text": "cichlids of Lake Victoria"
+ },
+ "h07": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=game+fish+in+the+Mediterranean&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 3091.5
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=game+fish+in+the+Mediterranean&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 4613.5
+   }
+  ],
+  "ids": [],
+  "ms": 7705.0,
+  "text": "game fish in the Mediterranean"
+ },
+ "h08": {
+  "steps": [
+   {
+    "form": "Common name: is",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=endangered+freshwater+fish&crit1_operator=EQUAL",
+    "hits": 0,
+    "ms": 3129.3
+   },
+   {
+    "form": "Common name: contains",
+    "url": "https://www.fishbase.se/ComNames/CommonNameSearchList.php?CommonName=endangered+freshwater+fish&crit1_operator=CONTAINS",
+    "hits": 0,
+    "ms": 6641.7
+   }
+  ],
+  "ids": [],
+  "ms": 9771.0,
+  "text": "endangered freshwater fish"
+ }
+}

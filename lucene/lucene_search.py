@@ -30,7 +30,26 @@ TEXT_BOOSTS = {           # váha poľa pri voľnom texte (BM25DisjunctionMax)
     "biology": 1.5,
     "description": 1.2,
     "etymology": 1.0,
+    "traits": 2.0,        # threat_to_humans, IUCN, použitia, habitat, zóna
 }
+
+
+# slová dopytu bez informačnej hodnoty pre fulltext (KROK 6 – evaluácia)
+QUERY_STOP = frozenset("""
+a an the of in on at to from for with and or by is are what which that this
+fish fishes species kind kinds type types living live lives found
+""".split())
+
+
+def word_forms(tok):
+    """Analyzér indexu nestemuje – množné číslo zjednotíme v dopyte:
+    sharks -> shark, fisheries -> fishery, rays -> ray."""
+    forms = [tok]
+    if len(tok) > 4 and tok.endswith("ies"):
+        forms.append(tok[:-3] + "y")
+    elif len(tok) > 3 and tok.endswith("s") and not tok.endswith("ss"):
+        forms.append(tok[:-1])
+    return forms
 
 
 class Hit:
@@ -109,14 +128,19 @@ class FishSearch:
         ale s TF saturáciou a dĺžkovou normalizáciou BM25."""
         import re
         toks = re.findall(r"[a-z0-9]+", query.lower())
+        # KROK 6: "fish"/"species" v kolekcii rýb nič nehovorí, ale s boostom
+        # common_name 8x ťahalo hore "Rabbit fish", "Elephant Fish"…
+        content = [t for t in toks if t not in QUERY_STOP]
+        toks = content or toks
         if not toks:
             return []
         bq = self.BQ.Builder()
         for t in toks:
             clauses = []
-            for fld, boost in TEXT_BOOSTS.items():
-                clauses.append(self.BQry(self.TQ(self.Term(fld, t)),
-                                         float(boost)))
+            for form in word_forms(t):
+                for fld, boost in TEXT_BOOSTS.items():
+                    clauses.append(self.BQry(self.TQ(self.Term(fld, form)),
+                                             float(boost)))
             dm = self.DMX(clauses, 0.1)
             bq.add(dm, self.BC.Occur.SHOULD)
         return self._run(bq.build(), n)
@@ -148,6 +172,9 @@ class FishSearch:
                              3.0), self.BC.Occur.SHOULD)
             bq.add(self.BQry(self.TQ(self.Term("common_name", t)),
                              2.0), self.BC.Occur.SHOULD)
+            # preklep v bežnom názve ("nothern pike") – doplnené po evaluácii
+            bq.add(self.BQry(self.FQ(self.Term("common_name", t), 1),
+                             1.5), self.BC.Occur.SHOULD)
         return self._run(bq.build(), n), "ranked"
 
     # -------------------------------------------------------- boolovské ----

@@ -1,0 +1,368 @@
+# Výsledky z Google pre evaluáciu (eval/evaluate.py).
+#
+# Zber: 30. 11. 2026, google.com, hl=en, gl=us, pws=0 (bez personalizácie),
+# Chrome cez rozšírenie Claude in Chrome. Prvých 10 organických výsledkov
+# (bez reklám, „People also ask“, videí a obrázkov v karuseli).
+# q01–q19: 1. strana, ak mala menej ako 10 výsledkov, doplnené z 2. strany.
+# q20–q22, h01–h08: iba 1. strana (Google po q19 zablokoval skriptované
+# načítanie 2. strany a pri h02 zobrazil CAPTCHA, ktorú vyriešil používateľ),
+# preto niektoré dopyty majú menej ako 10 riadkov – chýbajúce pozície sa
+# rátajú ako nerelevantné.
+# Parametre URL za „?“ nie sú uložené (nástroj ich pri zbere nevypisoval).
+#
+# Formát riadku:   poradie | URL | relevancia | poznámka (titulok)
+#   relevancia 1 = stránka je o hľadanom druhu (známy druh / preklep), resp.
+#                  odpovedá na tematickú otázku – uvádza ryby, ktoré
+#                  spĺňajú obe časti dopytu (napr. športové ryby A Stredomorie)
+#   relevancia 0 = iná téma (homonymá: ElectricFish nabíjačky, Amazon.com,
+#                  electriceel.com), len všeobecná stránka bez odpovede,
+#                  alebo splnená len jedna časť dopytu
+#   prázdna      = posúdi sa automaticky, ak je to stránka druhu na FishBase
+#                  alebo Wikipédii; inak sa ráta ako neposúdená (= 0)
+# Posúdenie relevancie: ručne podľa titulku a URL (jeden hodnotiteľ).
+
+## q01 | Northern pike
+1 | https://en.wikipedia.org/wiki/Northern_pike | 1 | Northern pike
+2 | https://www.fws.gov/story/northern-pike | 1 | Northern Pike / U.S. Fish & Wildlife Service
+3 | https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html | 1 | Species Profile - Northern Pike
+4 | https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf | 1 | Northern pike life history
+5 | https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly | 1 | Northern Pike Species Profile, Alaska Department of Fish and Game
+6 | https://www.onxmaps.com/fish/species/northern-pike | 1 | A Guide to Northern Pike Fishing
+7 | https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/ | 1 | Life History of a Fish: Northern Pike
+8 | https://www.youtube.com/watch?v=TKd30xOW-_s | 1 | The Northern Pike — Everything You Need to Know (video)
+9 | https://gfp.sd.gov/northern-pike/ | 1 | Northern Pike / South Dakota Game, Fish, and Parks
+10 | https://www.hookhack.com/html/fom040113_northernpike | 1 | Northern Pike, Fish of the Month
+
+## q02 | Atlantic salmon
+1 | https://en.wikipedia.org/wiki/Atlantic_salmon | 1 | Atlantic salmon
+2 | https://www.fisheries.noaa.gov/species/atlantic-salmon | 1 | Atlantic Salmon (NOAA)
+3 | https://www.fws.gov/species/atlantic-salmon-salmo-salar | 1 | Atlantic Salmon (Salmo salar)
+4 | https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38210 | 1 | Atlantic salmon seafood recommendation
+5 | https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/ | 1 | Atlantic Salmon Overview
+6 | https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon | 1 | Species in the Spotlight: Atlantic Salmon (video)
+7 | https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon | 1 | Pacific Salmon vs. Atlantic Salmon
+8 | https://www.adfg.alaska.gov/index.cfm?adfg=invasiveprofiles.atlanticsalmon_characteristics | 1 | Atlantic Salmon Identification, Biology - Alaska
+9 | https://nasco.int/atlantic-salmon/rivers/ | 1 | Salmon in Rivers - NASCO
+10 | https://www.montereybayaquarium.org/animals-the-ocean/how-to-choose-sustainable-seafood/sustainable-seafood-guides/salmon-buying-guide | 0 | Sustainable salmon (všeobecný nákupný sprievodca)
+
+## q03 | great white shark
+1 | https://en.wikipedia.org/wiki/Great_white_shark | 1 | Great white shark
+2 | https://www.worldwildlife.org/species/shark/great-white-shark/ | 1 | Great White Shark / WWF
+3 | https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2 | 1 | Great white shark numbers are rising (článok)
+4 | https://www.fisheries.noaa.gov/species/white-shark | 1 | White Shark (NOAA)
+5 | https://www.nationalgeographic.com/animals/fish/facts/great-white-shark | 1 | Great white sharks, facts and information
+6 | https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks | 1 | How Big are Great White Sharks? / Smithsonian
+7 | https://www.natgeokids.com/uk/discover/animals/sea-life/great-white-sharks/ | 1 | 10 facts about great white sharks
+8 | https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/ | 1 | Reddit diskusia o útokoch
+9 | https://seaworld.org/animals/facts/cartilaginous-fish/great-white-shark/ | 1 | Great White Shark Facts / SeaWorld
+10 | https://www.australiangeographic.com.au/fact-file/great-white-shark-carcharodon-carcharias/ | 1 | Fact File: Great white shark
+
+## q04 | Esox lucius
+1 | https://en.wikipedia.org/wiki/Northern_pike | 1 | Northern pike
+2 | https://www.fws.gov/species/northern-pike-esox-lucius | 1 | Northern Pike (Esox lucius)
+3 | https://www.fishbase.se/summary/esox-lucius.html | 1 | Esox lucius, Northern pike (FishBase)
+4 | https://www.inaturalist.org/taxa/55387-Esox-lucius | 1 | Northern Pike (Esox lucius)
+5 | https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.102929/Esox_lucius | 1 | Esox lucius
+6 | https://news.orvis.com/fly-fishing/fish-facts-northern-pike-esox-lucius-2 | 1 | Fish Facts: Northern Pike
+7 | https://nas.er.usgs.gov/queries/factsheet.aspx | 1 | Northern Pike - Species Profile - USGS NAS
+8 | https://www.iucnredlist.org/species/135631/58312794/pdf | 1 | IUCN Red List - Esox lucius
+9 | https://conservancy.umn.edu/items/adc9ea4e-52eb-467f-bfae-93050625975c | 1 | Northern Pike Home Range Area (štúdia)
+10 | https://www.nps.gov/miss/learn/nature/northern-pike.htm | 1 | Northern Pike - Mississippi National River
+
+## q05 | electric eel
+1 | https://en.wikipedia.org/wiki/Electric_eel | 1 | Electric eel
+2 | https://nationalzoo.si.edu/animals/electric-eel | 1 | Electric eel / National Zoo
+3 | https://aqua.org/explore/animals/electric-eel | 1 | Electric Eel / National Aquarium
+4 | https://www.uwa.edu.au/study/-/media/faculties/science/docs/electric-eels.pdf | 1 | Electric eels (PDF)
+5 | https://www.nationalgeographic.com/animals/fish/facts/electric-eel | 1 | Electric Eel / National Geographic
+6 | https://www.facebook.com/natgeo/videos/electric-eels-can-produce-shocks-of-up-to-860-volts-generated-by-organs-that-tak/1102205742225925/ | 1 | NatGeo video
+7 | https://www.nhm.ac.uk/discover/how-do-electric-eels-work.html | 1 | How do electric eels work?
+8 | https://www.bristolaquarium.co.uk/blog/what-is-an-electric-eel/ | 1 | What is an Electric Eel?
+9 | https://electriceel.com/ | 0 | Electric Eel – výrobca nástrojov na čistenie odpadov
+10 | https://www.discoverwildlife.com/animal-facts/fish/how-an-electric-eel-works | 1 | How an electric eel works
+
+## q06 | wels catfish
+1 | https://en.wikipedia.org/wiki/Wels_catfish | 1 | Wels catfish
+2 | https://nas.er.usgs.gov/queries/greatlakes/FactSheet.aspx | 1 | Species Profile - Wels Catfish - USGS NAS
+3 | https://www.inaturalist.org/taxa/112581-Silurus-glanis | 1 | Wels Catfish (Silurus glanis)
+4 | https://www.misin.msu.edu/facts/273 | 1 | Wels catfish — MISIN
+5 | https://www.fieldandstream.com/stories/fishing/freshwater-fishing/catfishing/biggest-wels-catfish | 1 | The 10 Biggest Wels Catfish Ever Caught
+6 | https://jeffcurrier.com/fly-fishing-for-wels-catfish/ | 1 | Fly Fishing for Wels Catfish
+7 | https://igfa.org/member-services/world-record/common-name/Wels | 1 | Wels – IGFA svetové rekordy
+8 | https://www.michigan.gov/invasives/id-report/fish/wels-catfish | 1 | Wels Catfish / Michigan invasives
+9 | https://www.anglingdirect.co.uk/species-guide/wels-catfish-silurus-glanis | 1 | Wels Catfish / Fish Species Guide
+10 | https://www.facebook.com/JackPerksPhotography/posts/wels-catfish-are-the-best-fish-ever-welscatfish-science-nature/1459941666170465/ | 1 | Facebook príspevok o sumcovi
+
+## q07 | neon tetra
+1 | https://en.wikipedia.org/wiki/Neon_tetra | 1 | Neon tetra
+2 | https://www.petsmart.com/fish/live-fish/goldfish-betta-and-more/neon-tetra-23507.html | 1 | Neon Tetra (obchod)
+3 | https://aquaticarts.com/products/neon-tetras | 1 | Neon Tetra (Paracheirodon innesi), Tank-Bred (obchod)
+4 | https://flipaquatics.com/blogs/news/neon-tetra | 1 | Neon Tetra: A Complete Species Profile
+5 | https://www.youtube.com/watch | 1 | The Neon Tetra: Complete Beginners Guide (video)
+6 | https://aquahuna.com/products/neon-tetra | 1 | Neon Tetra (obchod)
+7 | https://www.seriouslyfish.com/species/paracheirodon-innesi | 1 | Paracheirodon innesi (Neon Tetra)
+8 | https://www.webmd.com/pets/what-to-know-about-neon-tetra | 1 | What to Know About Neon Tetra
+9 | https://petzonesd.com/blogs/blog/neon-tetra-a-vibrant-and-popular-freshwater-aquarium-fish | 1 | Neon Tetra blog
+10 | https://www.liveaquaria.com/collections/tetras | 0 | Tetras – kategória obchodu (všeobecne)
+
+## q08 | ocean sunfish
+1 | https://en.wikipedia.org/wiki/Ocean_sunfish | 1 | Ocean sunfish
+2 | https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant | 1 | Mola mola - The Ocean's Gentle Giant
+3 | https://www.montereybayaquarium.org/animals-the-ocean/animals-a-to-z/ocean-sunfish | 1 | Ocean sunfish / Monterey Bay Aquarium
+4 | https://www.nationalgeographic.com/animals/fish/facts/ocean-sunfish | 1 | Ocean Sunfish (Mola)
+5 | https://www.wildlifetrusts.org/wildlife-explorer/marine/fish-including-sharks-skates-and-rays/sunfish | 1 | Sunfish / Wildlife Trusts
+6 | https://capemaywhalewatch.com/blog/the-mystery-of-the-oceanic-sunfish-mola-mola/ | 1 | The Mystery Of The Oceanic Sunfish
+7 | https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/ | 1 | Ocean Sunfish, Mola mola / Australian Museum
+8 | https://www.fishbase.se/summary/mola-mola | 1 | Mola mola, Ocean sunfish (FishBase)
+9 | https://pmc.ncbi.nlm.nih.gov/articles/PMC6081505/ | 1 | The locomotor system of the ocean sunfish (štúdia)
+10 | https://2seewhales.com/blog/ocean-sunfish-facts/ | 1 | Ocean Sunfish Facts
+
+## q09 | nothern pike
+1 | https://en.wikipedia.org/wiki/Northern_pike | 1 | Northern pike (Google preklep opravil bez upozornenia)
+2 | https://www.fws.gov/story/northern-pike | 1 | Northern Pike / U.S. Fish & Wildlife Service
+3 | https://www.dnr.state.mn.us/minnaqua/speciesprofile/northern_pike.html | 1 | Species Profile - Northern Pike
+4 | https://dnr.wisconsin.gov/sites/default/files/topic/Fishing/LM_NorthernPike.pdf | 1 | Northern pike life history
+5 | https://www.adfg.alaska.gov/index.cfm?adfg=northernpike.printerfriendly | 1 | Northern Pike Species Profile, Alaska
+6 | https://www.onxmaps.com/fish/species/northern-pike | 1 | A Guide to Northern Pike Fishing
+7 | https://blog.baityourhook.com/life-history-of-a-fish-northern-pike/ | 1 | Life History of a Fish: Northern Pike
+8 | https://www.youtube.com/watch?v=TKd30xOW-_s | 1 | The Northern Pike — Everything You Need to Know (video)
+9 | https://gfp.sd.gov/northern-pike/ | 1 | Northern Pike / South Dakota GFP
+10 | https://www.hookhack.com/html/fom040113_northernpike | 1 | Northern Pike, Fish of the Month
+
+## q10 | Salmo salr
+1 | https://en.wikipedia.org/wiki/Atlantic_salmon | 1 | Atlantic salmon (preklep opravený)
+2 | https://www.fws.gov/species/atlantic-salmon-salmo-salar | 1 | Atlantic Salmon (Salmo salar)
+3 | https://www.fishbase.se/summary/Salmo_salar.html | 1 | Salmo salar, Atlantic salmon (FishBase)
+4 | https://animaldiversity.org/accounts/Salmo_salar/ | 1 | Salmo salar / Animal Diversity Web
+5 | https://cfsanappsexternal.fda.gov/scripts/fdcc/index.cfm | 0 | The Seafood List (FDA, všeobecný zoznam)
+6 | https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.104403/Salmo_salar | 1 | Salmo salar / NatureServe
+7 | http://marinespecies.org/aphia.php | 1 | Salmo salar Linnaeus, 1758 (WoRMS)
+8 | https://www.inaturalist.org/es/taxa/48648-Salmo-salar | 1 | Salmón del Atlantico (Salmo salar)
+9 | https://ecos.fws.gov/ecp/species/2097 | 1 | Species Profile for Atlantic salmon
+10 | https://species.nbnatlas.org/species/NBNSYS0000188606 | 1 | Salmo salar : Atlantic Salmon
+
+## q11 | atlantic samon
+1 | https://en.wikipedia.org/wiki/Atlantic_salmon | 1 | Atlantic salmon (preklep opravený)
+2 | https://www.fisheries.noaa.gov/species/atlantic-salmon | 1 | Atlantic Salmon (NOAA)
+3 | https://www.fws.gov/species/atlantic-salmon-salmo-salar | 1 | Atlantic Salmon (Salmo salar)
+4 | https://mainesalmonrivers.org/what-we-do/hatcheries/parr-project/atlantic-salmon-overview/ | 1 | Atlantic Salmon Overview
+5 | https://videos.fisheries.noaa.gov/detail/videos/fish/video/5450090341001/species-in-the-spotlight:-atlantic-salmon | 1 | Species in the Spotlight (video)
+6 | https://www.seafoodwatch.org/recommendation/salmon/atlantic-salmon-38769 | 1 | Atlantic salmon seafood recommendation
+7 | https://invasivespecies.wa.gov/atlantic-salmon/ | 1 | Atlantic Salmon / WA invasive species
+8 | https://www.vitalchoice.com/articles/food-facts/pacific-vs-atlantic-salmon | 1 | Pacific Salmon vs. Atlantic Salmon
+9 | https://www.wildlifetrusts.org/wildlife-explorer/freshwater-fish/atlantic-salmon | 1 | Atlantic salmon / Wildlife Trusts
+10 | https://newenglandwholesale.com/product/atlantic-salmon/ | 0 | Atlantic Salmon – veľkoobchod (produkt, filety)
+
+## q12 | great white shrak
+1 | https://en.wikipedia.org/wiki/Great_white_shark | 1 | Great white shark (preklep opravený)
+2 | https://www.worldwildlife.org/species/shark/great-white-shark/ | 1 | Great White Shark / WWF
+3 | https://www.thetimes.com/life-style/wildlife-nature/article/great-white-sharks-america-krw5rwjw2 | 1 | Great white shark numbers are rising
+4 | https://www.fisheries.noaa.gov/species/white-shark | 1 | White Shark (NOAA)
+5 | https://www.nationalgeographic.com/animals/fish/facts/great-white-shark | 1 | Great white sharks, facts and information
+6 | https://ocean.si.edu/ocean-life/sharks-rays/how-big-are-great-white-sharks | 1 | How Big are Great White Sharks?
+7 | https://www.mysticaquarium.org/whats-new/blog/exploring-great-white-sharks-fact-vs-fiction/ | 1 | Exploring Great White Sharks: Fact vs. Fiction
+8 | https://www.parquesreunidos.com/en/blog/the-great-white-shark | 1 | The Great White Shark
+9 | https://www.reddit.com/r/sharks/comments/1y3dgfr/why_do_great_white_sharks_appear_to_attack_humans/ | 1 | Reddit diskusia
+10 | https://oceana.org/marine-life/great-white-shark/ | 1 | Great White Shark / Oceana
+
+## q13 | electric fish
+1 | https://en.wikipedia.org/wiki/Electric_fish | 1 | Electric fish
+2 | https://electricfish.co/ | 0 | ElectricFish – nabíjačky pre elektromobily
+3 | https://www.neaq.org/mormyrids-unique-fish-use-electricity-to-communicate/ | 1 | Mormyrids use electricity to communicate
+4 | https://www.britannica.com/animal/Electrophorus-electricus | 1 | Electrophorus electricus / Britannica
+5 | https://a-z-animals.com/animals/fish/types-of-electric-fish-discover-10-shocking-fish/ | 1 | Types of Electric Fish: 10 Shocking Fish
+6 | https://www.youtube.com/shorts/LYBi5-2lY3g | 1 | Electric Eel: 860 Volts (video)
+7 | https://www.sciencedirect.com/science/article/pii/S0960982211003496 | 1 | Electric fish (Current Biology)
+8 | https://www.facebook.com/fekaz.femi/posts/many-of-us-have-read-or-heard-about-the-electric-fish-this-fish-emits-electricit/10225066717569248/ | 1 | Facebook príspevok o elektrickom úhorovi
+9 | https://utmsi.utexas.edu/science-and-the-sea/radio-program/electric-fish/ | 1 | Electric Fish - UT Marine Science Institute
+10 | https://www.discoverwildlife.com/animal-facts/what-is-electroreception | 1 | Electroreception / electric fish
+
+## q14 | venomous fish
+1 | https://en.wikipedia.org/wiki/Venomous_fish | 1 | Venomous fish
+2 | https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish | 1 | 10 of the World's Most Dangerous Fish
+3 | https://www.facebook.com/barjacksfishing/posts/10-fish-that-can-actually-poison-you-or-deliver-a-venomous-sting-%EF%B8%8Fsome-are-dange/1111928668360414/ | 1 | 10 fish that can poison you or deliver a venomous sting
+4 | https://www.visitsealife.com/sydney/whats-inside/animals/venomous-fish-species/ | 1 | Venomous Fish / Sea Life Sydney
+5 | https://roundglasssustain.com/photo-stories/venomous-sea-creatures | 1 | Common Venomous Reef Creatures
+6 | https://fishbio.com/a-bite-sized-exploration-of-venomous-and-poisonous-fish/ | 1 | Venomous and Poisonous Fish
+7 | https://www.siladen.com/the-oceans-most-venomous-fish-reef-stonefish/ | 1 | Reef Stonefish: The Oceans Most Venomous Fish
+8 | https://fishy-af.com/blogs/species-guide/top-10-poisonous-and-venomous-fish | 1 | Top 10 Poisonous and Venomous Fish
+9 | https://www.reddit.com/r/interestingasfuck/comments/o1c9ik/the_most_poisonous_fish_in_the_world_called/ | 1 | Synanceia (Reddit)
+10 | https://www.reddit.com/r/ocean/comments/1t43ys3/the_most_poisonous_fish_in_world/ | 1 | The most poisonous fish (Reddit)
+
+## q15 | fish causing ciguatera poisoning
+1 | https://my.clevelandclinic.org/health/diseases/ciguatera | 1 | Ciguatera: Symptoms, Treatment (uvádza rizikové ryby)
+2 | https://pmc.ncbi.nlm.nih.gov/articles/PMC2579736/ | 1 | Ciguatera Fish Poisoning: Treatment, Prevention
+3 | https://www.cdph.ca.gov/Programs/CID/DCDC/CDPH%20Document%20Library/CiguateraFishPoisoningFactSheet.pdf | 1 | Ciguatera Fish Poisoning Fact Sheet
+4 | https://en.wikipedia.org/wiki/Ciguatera_fish_poisoning | 1 | Ciguatera fish poisoning
+5 | https://coastalscience.noaa.gov/project/ciguatera-fish-poisoning-identifying-toxic-species/ | 1 | Ciguatera: Identifying Toxic Species (NOAA)
+6 | https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning | 1 | Fish Poisoning / Johns Hopkins
+7 | https://emedicine.medscape.com/article/813869-overview | 1 | Ciguatera Toxicity / Medscape
+8 | https://wwwnc.cdc.gov/travel/page/fish-poisoning-ciguatera-scombroid | 1 | Food Poisoning from Seafood / CDC
+9 | https://www.healthnz.govt.nz/health-topics/conditions-treatments/food-and-water-borne-diseases/ciguatera-fish-poisoning | 1 | Ciguatera fish poisoning / Health NZ
+10 | https://www.ecdc.europa.eu/en/topics-z/ciguatera-fish-poisoning/factsheet-health-professionals-ciguatera-fish-poisoning | 1 | Factsheet ECDC
+
+## q16 | fish living in the Black Sea
+1 | https://www.fishi-pedia.com/fishes/native_regions/mer-noire | 1 | Black Sea - List of fishes - Fishipedia
+2 | https://en.wikipedia.org/wiki/List_of_fishes_of_the_Black_Sea | 1 | List of fishes of the Black Sea
+3 | https://www.fishbase.se/identification/RegionSpeciesList.php | 1 | Fish list in Black Sea (FishBase – špecializovaný zoznam)
+4 | https://mrbaba.bg/en/blog-vidove-riba-cherno-more | 1 | Black Sea fish species and when they taste best
+5 | https://www.reddit.com/r/Fishing/comments/1gbi6j9/the_black_sea_the_most_boring_place_for_fishing/ | 0 | Reddit – sťažnosť na rybolov, nie zoznam rýb
+6 | https://www.inaturalist.org/projects/marine-fish-of-the-black-sea-and-azov-sea | 1 | Marine Fish of the Black Sea and Azov Sea
+7 | https://allfishes.org/fish-habitat/fauna-of-the-black-sea/ | 1 | Black Sea — Allfishes
+8 | https://www.fao.org/4/n7372e/N7372E03.htm | 1 | State of fisheries in the Black Sea (FAO)
+9 | https://www.facebook.com/fb-answers/black-sea-fish-species-list/ | 1 | Black Sea Fish Species List
+10 | https://www.fishbase.se/trophiceco/FishEcoList.php | 1 | Species in the Black Sea (FishBase – ekosystém)
+
+## q17 | fish of the Danube river
+1 | https://www.fishbase.se/identification/RegionSpeciesList.php | 1 | Fish list in Danube (FishBase – špecializovaný zoznam)
+2 | https://www.fishi-pedia.com/fishes/basins/danube | 1 | Danube - List of fishes - Fishipedia
+3 | https://blueplanetaquarium.com/blog/which-fish-live-in-the-danube-river/ | 1 | Which Fish Live in the Danube River?
+4 | https://www.fishbase.se/identification/RegionSpeciesList.php#2 | 1 | Fish list in Danube (FishBase, druhá varianta zoznamu)
+5 | https://www.facebook.com/fb-answers/fish-species-in-danube-river/ | 1 | Fish Species in the Danube River
+6 | https://www.icpdr.org/publications/danube-day-2006-river-life | 1 | Danube Day 2006: River of Life
+7 | https://www.danubelifelines.eu/blog/giants-and-sprinters-safeguarding-the-danubes-migratory-fish | 1 | Danube Migratory Fish: Sturgeons & Shads
+8 | https://en.wikipedia.org/wiki/Danube | 0 | Danube – článok o rieke, nie o rybách
+9 | http://fishing-worldrecords.com/find | 0 | Fishing world records – vyhľadávanie v databáze rekordov
+10 | https://pubmed.ncbi.nlm.nih.gov/42204173/ | 1 | The Danube Fish Database
+
+## q18 | critically endangered sharks
+1 | https://saveourseas.com/worldofsharks/which-sharks-are-the-most-endangered | 1 | Which sharks are the most endangered?
+2 | https://sharkangels.org/the-top-10-most-critically-endangered-sharks-and-rays/ | 1 | Top 10 Critically Endangered Sharks and Rays
+3 | https://en.wikipedia.org/wiki/List_of_threatened_sharks | 1 | List of threatened sharks
+4 | https://sharkguardian.org/how-many-sharks-are-threatened-endangered | 1 | How many sharks are endangered?
+5 | https://www.iucnssg.org/resources/policy-planning/iucnredlist/ | 0 | IUCN Red List – všeobecná stránka skupiny, bez zoznamu druhov
+6 | https://www.worldwildlife.org/species/shark/ | 0 | Sharks / WWF – všeobecne o žralokoch
+7 | https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2025.1604454/full | 1 | Sale of critically endangered sharks in the US
+8 | https://www.fisheries.noaa.gov/international-affairs/shark-conservation | 0 | Shark Conservation – všeobecne
+9 | https://www.facebook.com/groups/SharkMOOC/posts/1746194305687210/ | 1 | Critically endangered shark species according to IUCN
+10 | https://www.hai.swiss/en/database/red-list | 1 | Endangered sharks in the Red List
+
+## q19 | fish larger than 3 meters
+1 | https://en.wikipedia.org/wiki/Arapaima | 1 | Arapaima
+2 | https://tnature.substack.com/p/insanely-large-fishes | 1 | Eight Enormously Large Fishes
+3 | https://www.discoverwildlife.com/animal-facts/fish/largest-river-fish | 1 | Largest river fish
+4 | https://en.wikipedia.org/wiki/List_of_largest_fish | 1 | List of largest fish
+5 | https://ocean.si.edu/ocean-life/fish/mola-mola-oceans-gentle-giant | 1 | Mola mola (do 3,3 m)
+6 | https://anglers-time.com/en/5973/ | 1 | Pirarucu, one of the largest freshwater fish
+7 | http://fishecology.org/Fishfacts/Largest%20fish%20in%20the%20world/ | 1 | Largest fish in the world (R. Rountree)
+8 | https://www.facebook.com/groups/803841163345267/posts/929609574101758/ | 1 | What fish is 3m long?
+9 | https://fishingbooker.com/blog/biggest-freshwater-fish/ | 1 | Biggest Freshwater Fish
+10 | https://www.quora.com/What-is-the-biggest-fast-moving-fish-species-in-the-world | 1 | Biggest fast-moving fish (Quora)
+
+## q20 | deep sea fish
+1 | https://en.wikipedia.org/wiki/Deep-sea_fish | 1 | Deep-sea fish
+2 | https://www.montereybayaquarium.org/visit/exhibits/into-the-deep/deep-sea-animals-a-to-z | 1 | Deep sea animals A to Z
+3 | https://news.mongabay.com/short-article/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/ | 1 | A tiny deep-sea fish named a new species
+4 | https://www.nhm.ac.uk/discover/the-fishes-of-the-deep-sea.html | 1 | The fishes of the deep sea
+5 | https://www.sciencedaily.com/releases/2026/11/261117033917.htm | 1 | Deep-sea fish with a see-through head
+6 | https://australian.museum/learn/animals/fishes/deep-sea-fish-images/ | 1 | Deep sea fishes gallery
+7 | https://oceanexplorer.noaa.gov/ocean-fact/what-is-the-deepest-living-fish/ | 1 | What is the deepest-living fish?
+8 | https://fishingbooker.com/blog/deep-sea-fish/ | 0 | Deep Sea Fish – sprievodca rybolovom na otvorenom mori (nie hlbokomorské ryby)
+9 | https://www.mbari.org/education/animals-of-the-deep/ | 1 | Animals of the Deep (MBARI)
+10 | https://www.reddit.com/r/deepseacreatures/comments/1dzafs1/what_are_some_of_your_personal_favorite_deep_sea/ | 1 | Favorite deep sea fish (Reddit)
+
+## q21 | aquarium fish from the Amazon
+1 | https://www.fishi-pedia.com/fishes/basins/amazone | 1 | Amazon - List of fishes - Fishipedia
+2 | https://amazoniafish.com/ | 1 | Amazonia Tropical Fish – Angelfish & Discus
+3 | https://www.reddit.com/r/Aquariums/comments/hfa0s3/amazon_biotope_aquarium_what_fish/ | 1 | Amazon Biotope Aquarium? What Fish?
+4 | https://laselvajunglelodge.com/fish-of-the-amazon-a-simple-guide/ | 1 | Fish of the Amazon: A Simple Guide
+5 | https://www.amazon.com/live-freshwater-fish-aquarium/s | 0 | Amazon.com – e-shop (zámena „Amazon“ rieka/obchod)
+6 | https://uk.pinterest.com/ituarteandres/fish-for-an-amazon-biotope/ | 1 | 25 Fish for an Amazon Biotope
+7 | https://glassandgill.co.za/pages/amazon-rain-forest | 1 | Amazon & South American Aquarium Fish
+8 | https://www.practicalfishkeeping.co.uk/features/how-to-set-up-an-amazon-themed-aquarium/ | 1 | How to set up an Amazon themed aquarium
+9 | https://www.facebook.com/groups/ColoringBooksForAdults/posts/4513820328898884/ | 1 | Amazon basin fish in a freshwater aquarium
+
+## q22 | salmon and trout species
+1 | https://extension.purdue.edu/extmedia/fnr/fnr-579-w.pdf | 1 | Salmon and Trout of the Great Lakes
+2 | https://ocean.si.edu/ocean-life/fish/complicated-tale-salmon-and-trout | 1 | The Complicated Tale of Salmon and Trout
+3 | https://www.michigan.gov/dnr/-/media/Project/Websites/dnr/Documents/Education/Misc/ID-GL-Trout-Salmon.pdf | 1 | Know your Great Lakes Trout & Salmon Species
+4 | https://nativetroutflyfishing.com/troutandsalmon.htm | 1 | Trout and Salmon Species
+5 | https://kingcounty.gov/en/dept/dnrp/nature-recreation/environment-ecology-conservation/wildlife/fish-and-shellfish/sal… | 1 | (URL skrátená pri zbere) Salmon and trout identification - King County
+6 | https://scottandnix.com/pages/north-american-trout-salmon-species | 1 | North American Trout & Salmon Species
+7 | https://outdoorcharts.com/products/trout-and-salmon-identification-chart-11 | 1 | Trout and Salmon Identification chart
+8 | https://www.adfg.alaska.gov/static-f/fishing/PDFs/sport/fishid-10hq.pdf | 1 | How to identify salmon, trout
+
+## h01 | Atlantic cod
+1 | https://en.wikipedia.org/wiki/Atlantic_cod | 1 | Atlantic cod
+2 | https://www.fisheries.noaa.gov/species/atlantic-cod | 1 | Atlantic Cod (NOAA)
+3 | https://www.inaturalist.org/taxa/63740-Gadus-morhua | 1 | Atlantic Cod (Gadus morhua)
+4 | https://www.seafoodwatch.org/recommendation/cod/atlantic-cod-23738 | 1 | Atlantic cod seafood recommendation
+5 | https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/atlantic-cod-fish | 1 | Atlantic Cod Fish - an overview
+6 | https://www.mass.gov/info-details/learn-about-atlantic-cod | 1 | Learn about Atlantic cod
+7 | https://www.faroeseseafood.com/species/atlantic-cod | 1 | Atlantic cod (Gadus morhua)
+8 | https://outerseas.co/blogs/learn/types-of-cod-fish | 1 | Types of Cod Fish (obsahuje Atlantic cod)
+9 | https://umaine.edu/cooperative-aquaculture/cod/ | 1 | Atlantic cod - aquaculture research
+10 | https://www.seaaroundus.org/atlantic-cod-past-and-present/ | 1 | Atlantic Cod: Past and Present
+
+## h02 | Oncorhynchus mykiss
+1 | https://en.wikipedia.org/wiki/Rainbow_trout | 1 | Rainbow trout
+2 | https://www.fws.gov/species/rainbow-trout-oncorhynchus-mykiss | 1 | Rainbow Trout (Oncorhynchus mykiss)
+3 | https://www.fishbase.se/summary/oncorhynchus-mykiss.html | 1 | Oncorhynchus mykiss, Rainbow trout (FishBase)
+4 | https://www.wildtrout.org/content/rainbow-trout | 1 | Rainbow Trout / Wild Trout Trust
+5 | https://nas.er.usgs.gov/queries/FactSheet.aspx | 1 | Rainbow Trout - Species Profile (USGS)
+6 | https://wildlife.ca.gov/Conservation/Fishes/Coastal-Rainbow-Trout-Steelhead | 1 | Coastal Rainbow Trout / Steelhead
+7 | https://www.nwf.org/Educational-Resources/Wildlife-Guide/Fish/Rainbow-Trout-Steelhead | 1 | Rainbow Trout and Steelhead
+8 | https://explorer.natureserve.org/Taxon/ELEMENT_GLOBAL.2.103810/Oncorhynchus_mykiss_irideus | 1 | Oncorhynchus mykiss irideus
+9 | https://news.orvis.com/fly-fishing/fish-facts-rainbow-trout-oncorhynchus-mykiss | 1 | Fish Facts: Rainbow Trout
+10 | https://www.nps.gov/shen/learn/nature/rainbow-trout.htm | 1 | Rainbow Trout / NPS
+
+## h03 | comon carp
+1 | https://en.wikipedia.org/wiki/Common_carp | 1 | Common carp (preklep opravený)
+2 | https://nas.er.usgs.gov/queries/factsheet.aspx | 1 | Common Carp - Species Profile (USGS)
+3 | https://www.dnr.state.mn.us/invasives/aquaticanimals/commoncarp/index.html | 1 | Common carp / Minnesota DNR
+4 | https://extension.umn.edu/natural-resources/forestry-and-wildlife/invasive-species/common-carp | 1 | Common carp - UMN Extension
+5 | https://www.inaturalist.org/taxa/53911-Cyprinus-carpio | 1 | European Carp (Cyprinus carpio)
+6 | https://www.seafoodwatch.org/recommendation/carp/common-carp-56480 | 1 | Common carp seafood recommendation
+7 | https://www.georgiaaquarium.org/animal/common-carp/ | 1 | Common Carp / Georgia Aquarium
+8 | https://www.cleanlakesalliance.org/lake-ecology/carp/ | 1 | Carp / Clean Lakes Alliance
+9 | https://www.fws.gov/rivers/carp/sites/default/files/documents/CIcommoncarp_0.pdf | 1 | Common carp (FWS, PDF)
+
+## h04 | red lionfsh
+1 | https://en.wikipedia.org/wiki/Red_lionfish | 1 | Red lionfish (preklep opravený)
+2 | https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/red-lionfish/ | 1 | Red Lionfish - Florida Museum
+3 | https://www.nationalgeographic.com/animals/fish/facts/red-lionfish | 1 | Red Lionfish / National Geographic
+4 | https://fishdatabase.com/red-lionfish | 1 | Red Lionfish - FishDatabase
+5 | https://www.seattleaquarium.org/animal/red-lionfish/ | 1 | Red lionfish / Seattle Aquarium
+6 | https://www.scseagrant.org/red-lionfish-super-invader-for-supper/ | 1 | Red Lionfish: A Super-Invader for Supper?
+7 | https://iiseagrant.org/NabInvader/AItoolkit/AI_Red_Lionfish.pdf | 1 | Red Lionfish (PDF)
+8 | https://www.seafoodwatch.org/recommendation/lionfish/red-lionfish-12474 | 1 | Red lionfish seafood recommendation
+9 | https://www.georgiaaquarium.org/animal/red-lionfish/ | 1 | Red Lionfish / Georgia Aquarium
+
+## h05 | fish poisonous to eat
+1 | https://en.wikipedia.org/wiki/Poisonous_fish | 1 | Poisonous fish
+2 | https://draxe.com/nutrition/fish-you-should-never-eat/ | 0 | 12 Worst Fish to Eat (výživa a udržateľnosť, nie jedovatosť)
+3 | https://www.facebook.com/barjacksfishing/photos/ | 1 | 10 fish that can poison you if eaten (URL skrátená pri zbere)
+4 | https://www.reddit.com/r/Fishing/comments/17x5p25/what_fish_cannot_be_eaten/ | 1 | What fish cannot be eaten?
+5 | https://www.hopkinsmedicine.org/health/conditions-and-diseases/fish-poisoning | 1 | Fish Poisoning / Johns Hopkins
+6 | https://www.britannica.com/list/10-of-the-worlds-most-dangerous-fish | 1 | 10 of the World's Most Dangerous Fish (vrátane čtverzubcov)
+7 | https://web-japan.org/trends/11_food/jfd202101_fugu.html | 1 | Fugu Are Poisonous
+8 | https://www.sahealth.sa.gov.au/wps/wcm/connect/public+content/sa+health+internet/conditions/infectious+diseases/fish+poisoning/ | 1 | Fish poisoning / SA Health (URL skrátená pri zbere)
+
+## h06 | cichlids of Lake Victoria
+1 | https://ronscichlids.com/collections/lake-victoria | 1 | Lake Victoria Cichlids for Sale
+2 | https://www.fishkeeper.co.uk/stories/lake-victoria-cichlids | 1 | Lake Victoria Cichlids
+3 | https://imperialtropicals.com/collections/lake-victoria | 1 | Lake Victoria cichlids (obchod)
+4 | https://www.popularmechanics.com/science/animals/a45487047/rapid-evolution-cichlid-lake-victoria/ | 1 | How 500 Fish Species Rapidly Evolved in One Lake
+5 | https://www.borstein.info/profiles/victoria/index.html | 1 | Lake Victoria Basin Cichlid Profiles
+6 | https://tropicalfishcompany.com/collections/lake-victoria-cichlids | 1 | Lake Victoria Cichlids (obchod)
+7 | https://thecichlidstage.com/new-website-dedicated-to-lake-victoria-basin-cichlids/ | 1 | Website dedicated to Lake Victoria basin cichlids
+8 | https://mikescichlids.com/shop/lake-victoria-cichlids/4 | 1 | Lake Victoria Cichlids (obchod)
+
+## h07 | game fish in the Mediterranean
+1 | https://www.marlinmag.com/travel/mediterraneans-big-game-fishery/ | 1 | Inside the Mediterranean's Big-Game Fishing
+2 | https://www.fishi-pedia.com/fishes/native_regions/mer-mediterranee | 0 | Mediterranean Sea - List of fishes (všetky ryby, nie športové)
+3 | https://en.wikipedia.org/wiki/List_of_marine_game_fish | 0 | List of marine game fish (nie je o Stredozemnom mori)
+4 | https://www.facebook.com/groups/1335205966563246/posts/3552582801492207/ | 1 | What fish can we catch in the Mediterranean Sea
+5 | https://fishing.news/news/39228/big-fish-in-search-of-mediterranean-trophy-fish | 1 | Big fish, in search of Mediterranean trophy fish
+6 | https://www.fishbase.se/trophiceco/FishEcoList.php | 0 | Species in the Mediterranean Sea (FishBase, všetky druhy)
+7 | https://gt-fishing.com/fishing-destinations/mittelmeer/ | 1 | Fishing in the Mediterranean Sea
+
+## h08 | endangered freshwater fish
+1 | https://ecos.fws.gov/ecp/report/species-listings-by-tax-group | 1 | FWS-Listed U.S. Species - Fishes
+2 | https://www.earthsendangered.com/continent.asp | 1 | Endangered Fish of North America - List
+3 | https://en.wikipedia.org/wiki/List_of_critically_endangered_fishes | 1 | List of critically endangered fishes
+4 | https://fishing.info/species/endangered-freshwater-fish/ | 1 | Endangered Fish in the US
+5 | https://fishdatabase.com/threatened-fish | 1 | Threatened Fish Species / FishDatabase
+6 | https://www.iucnredlist.org/fr/search/list | 0 | IUCN Red List – vyhľadávanie, filter neznámy
+7 | https://www.rewild.org/lost-species/fishes | 1 | Lost Fishes / Re:wild
+8 | https://iucn.org/press-release/202501/one-quarter-freshwater-animals-risk-extinction-iucn-red-list | 1 | One quarter of freshwater animals at risk (IUCN)

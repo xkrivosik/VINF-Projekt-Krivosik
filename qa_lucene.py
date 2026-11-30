@@ -119,22 +119,63 @@ def _abs_for(fish_id):
 def lucene_species_resolution(text):
     """Rezolúcia druhu cez Lucene: presný kľúč -> fráza -> fuzzy (preklepy).
     Vráti (row, how) v tvare ako qa.resolve_species."""
-    rows = qa.load_rows()
-    hits, how = fs().species(text, n=3)
-    if not hits:
-        return None, None
-    best = hits[0]
-    row = qa._BY_ID.get(best.id)
-    if row is None:
-        return None, None
-    # pri "ranked" akceptuj len spoľahlivú zhodu (aspoň jeden token v názve)
-    if how == "ranked":
-        toks = qa.species_tokens(qa.norm(text))
-        name = (row.get("scientific_name", "") + " " +
-                row.get("common_name", "")).lower()
-        if not any(t in name for t in toks):
-            return None, None
-    return row, f"lucene {how}"
+    qa.load_rows()
+    hits, how = fs().species(text, n=10)
+    if how == "exact":
+        row = qa._BY_ID.get(hits[0].id)
+        return (row, "lucene exact") if row else (None, None)
+    # pri "ranked" akceptuj prvý kandidát, ktorého NÁZOV dopytu zodpovedá
+    # (KROK 6: predtým stačil jeden spoločný token -> "nothern pike" dalo
+    #  Pomacentrus pikei, "venomous fish" náhodný druh)
+    toks = qa.species_tokens(qa.norm(text))
+    for h in hits:
+        row = qa._BY_ID.get(h.id)
+        if row is not None and name_matches(row, toks):
+            return row, f"lucene {how}"
+    return None, None
+
+
+def _edit_distance(a, b):
+    """Damerau-Levenshtein (OSA) – transpozícia 'shrak'/'shark' = 1 krok."""
+    d = [[i + j if i * j == 0 else 0 for j in range(len(b) + 1)]
+         for i in range(len(a) + 1)]
+    for i in range(1, len(a) + 1):
+        for j in range(1, len(b) + 1):
+            cost = a[i - 1] != b[j - 1]
+            d[i][j] = min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost)
+            if (i > 1 and j > 1 and a[i - 1] == b[j - 2]
+                    and a[i - 2] == b[j - 1]):
+                d[i][j] = min(d[i][j], d[i - 2][j - 2] + 1)
+    return d[-1][-1]
+
+
+def _tok_match(q, n):
+    if q == n:
+        return True
+    allowed = 0 if len(q) < 4 else (1 if len(q) < 8 else 2)
+    return allowed > 0 and abs(len(q) - len(n)) <= allowed \
+        and _edit_distance(q, n) <= allowed
+
+
+def name_matches(row, toks):
+    """Zodpovedá dopyt názvu druhu? (tolerancia preklepov)
+
+    Každý token dopytu musí byť v názve (bežnom alebo vedeckom) a zároveň
+    musí sedieť hlavné slovo názvu – pri bežnom názve posledné slovo
+    ("pike" v "Northern pike"), pri vedeckom rod. Tak "pike" -> Northern
+    pike prejde, ale "black sea" -> "Black sea shad" alebo "deep" ->
+    "Deep-sea smelt" nie."""
+    if not toks:
+        return False
+    for field, head_idx in (("common_name", -1), ("scientific_name", 0)):
+        name = qa.WORD_RE.findall(qa.norm(row.get(field)))
+        if not name:
+            continue
+        if not all(any(_tok_match(t, n) for n in name) for t in toks):
+            continue
+        if any(_tok_match(t, name[head_idx]) for t in toks):
+            return True
+    return False
 
 
 # ------------------------------------------------------------- príkazy ------
@@ -260,6 +301,10 @@ def _wrap_resolve(text):
             return row, how
         row, how = _ORIG_RESOLVE(t, rows)
         if how == "TF-IDF match in text":
+            # 3. krok (zhoda kdekoľvek v texte) prijmi len vtedy, ak sedí aj
+            # názov – inak je dopyt tematický a ide do fulltextu (KROK 6)
+            if not name_matches(row, qa.species_tokens(qa.norm(t))):
+                return None, None
             how = "Lucene BM25 match in text"   # 3. krok ide po Lucene
         return row, how
     return resolve
