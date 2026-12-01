@@ -263,7 +263,6 @@ def main() -> int:
            .parallelize(shards, numSlices=len(shards))
            .flatMap(lambda p: parse_shard(p, keep_wikitext)))
     df = spark.createDataFrame(rdd, schema_full)
-
     raw_dir = out_dir / "wiki_pages_raw"
     main_dir = out_dir / "wiki_main"
     red_dir = out_dir / "wiki_redirects"

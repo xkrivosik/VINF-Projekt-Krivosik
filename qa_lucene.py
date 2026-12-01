@@ -249,10 +249,32 @@ qa_lucene.py – aplikácia nad Lucene indexom (FishBase + wiki join dáta)
   top <pole> [--filter k=v]    sort cez DocValues, N najväčších
   ask "<otázka>"               plná QA z 1. fázy, ale vyhľadávanie beží v Lucene
   diet|chars|name|lives|region|size ...   odpovede z 1. fázy (s Lucene rezolúciou)
+
+  --limit N                    koľko rýb ukázať v zozname (default 15)
+  --top N                      koľko BM25 výsledkov pri fulltexte (default 5)
 """
 
 
+def _pop_int_opt(argv, name, default):
+    """Vytiahne z argv prepínač `--name N` (alebo `--name=N`) a vráti (hodnota, zvyšok)."""
+    value, out, i = default, [], 0
+    while i < len(argv):
+        a = argv[i]
+        if a == name and i + 1 < len(argv):
+            value = int(argv[i + 1])
+            i += 2
+            continue
+        if a.startswith(name + "="):
+            value = int(a.split("=", 1)[1])
+        else:
+            out.append(a)
+        i += 1
+    return value, out
+
+
 def main(argv):
+    limit, argv = _pop_int_opt(list(argv), "--limit", qa.DEFAULT_LIST_LIMIT)
+    top, argv = _pop_int_opt(argv, "--top", None)   # None = default príkazu
     if not argv:
         print(USAGE)
         return
@@ -260,7 +282,7 @@ def main(argv):
     text = " ".join(rest)
 
     if cmd == "search":
-        cmd_search(text)
+        cmd_search(text, top=top or 8)
     elif cmd == "species":
         cmd_species(text)
     elif cmd == "range" and len(rest) >= 3:
@@ -278,15 +300,15 @@ def main(argv):
         qa.answer_search = lucene_answer_search
         qa.resolve_species = _wrap_resolve(text)
         if cmd == "ask":
-            qa.answer(text, limit=qa.DEFAULT_LIST_LIMIT, top=5)
+            qa.answer(text, limit=limit, top=top or 5)
         else:
-            qa.run_cli_command(cmd, text, qa.DEFAULT_LIST_LIMIT, 5)
+            qa.run_cli_command(cmd, text, limit, top or 5)
     else:
         # voľná otázka bez príkazu
         qa.tfidf_search = lucene_search
         qa.answer_search = lucene_answer_search
-        qa.resolve_species = _wrap_resolve(text)
-        qa.answer(text, limit=qa.DEFAULT_LIST_LIMIT, top=5)
+        qa.resolve_species = _wrap_resolve(" ".join(argv))
+        qa.answer(" ".join(argv), limit=limit, top=top or 5)
 
 
 _ORIG_RESOLVE = qa.resolve_species
